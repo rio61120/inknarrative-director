@@ -40,9 +40,6 @@ def check(P, work, tl, video='final.mp4'):
     checks['sdr_bt709'] = all(vs.get(key) == 'bt709' for key in ('color_space', 'color_transfer', 'color_primaries')) and vs.get('color_range') == 'tv'
     checks['audio_stream'] = bool(a) and a['codec_name'] == codec_names.get(audio['codec'], audio['codec'])
     checks['audio_sample_rate'] = bool(a) and int(a['sample_rate']) == audio['sample_rate']
-    bitrate = str(audio['bitrate'])
-    target_bitrate = float(bitrate[:-1]) * {'k': 1000, 'm': 1000000}[bitrate[-1].lower()] if bitrate[-1].isalpha() else float(bitrate)
-    checks['audio_bitrate'] = bool(a) and abs(int(a.get('bit_rate', 0)) - target_bitrate) <= target_bitrate * 0.1
     # x264 writes encoder options into its unregistered SEI; absence is inconclusive.
     with v.open('rb') as stream:
         header = stream.read(4 * 1024 * 1024)
@@ -61,12 +58,31 @@ def check(P, work, tl, video='final.mp4'):
     if target_duration: checks['target_duration']=target_duration[0] <= dur <= target_duration[1]
     err = sh(['ffmpeg', '-hide_banner', '-i', str(v), '-af', 'loudnorm=print_format=json', '-vn', '-f', 'null', '-']).stderr
     m = json.JSONDecoder().raw_decode(err[err.rfind('{'):])[0] if '{' in err else {}
-    target = (P.get('audio') or {}).get('master', {})
+    audio_config = P.get('audio') or {}
+    target = audio_config.get('master', {})
     lufs, tp = float(m.get('input_i', 'nan')), float(m.get('input_tp', 'nan'))
+    silent_draft = (
+        video == 'draft.mp4'
+        and (audio_config.get('voice') or {}).get('mode') == 'none'
+        and not audio_config.get('music')
+        and not any(
+            scene.get('sfx') or scene.get('ambience')
+            or any('audio_gain_db' in layer for layer in scene.get('layers') or [])
+            for scene in P['scenes']
+        )
+        and not (work / 'audio' / 'master.wav').exists()
+        and lufs == tp == float('-inf')
+    )
+    if silent_draft:
+        warns.append('Audio bitrate check skipped for an intentionally silent draft.')
+    else:
+        bitrate = str(audio['bitrate'])
+        target_bitrate = float(bitrate[:-1]) * {'k': 1000, 'm': 1000000}[bitrate[-1].lower()] if bitrate[-1].isalpha() else float(bitrate)
+        checks['audio_bitrate'] = bool(a) and abs(int(a.get('bit_rate', 0)) - target_bitrate) <= target_bitrate * 0.1
     has_sound = lufs > -60
     checks['loudness'] = (not has_sound) or abs(lufs - target.get('lufs', -14)) <= 1.5
     checks['true_peak'] = (not has_sound) or tp <= target.get('true_peak', -1.5) + 0.6
-    if not has_sound:
+    if not has_sound and not silent_draft:
         warns.append('the video is silent')
     black = re.findall(r'black_start:([\d.]+) black_end:([\d.]+)', sh(['ffmpeg', '-hide_banner', '-i', str(v), '-vf', 'blackdetect=d=0.4:pic_th=0.97', '-an', '-f', 'null', '-']).stderr)
     dips = {round(s['start'], 1) for s in tl['scenes']}
@@ -75,8 +91,9 @@ def check(P, work, tl, video='final.mp4'):
             warns.append(f'black frames {float(b0):.2f}-{float(b1):.2f}s not at a scene boundary')
     for f0, fd in re.findall(r'freeze_start: ([\d.]+)[\s\S]*?freeze_duration: ([\d.]+)', sh(['ffmpeg', '-hide_banner', '-i', str(v), '-vf', 'freezedetect=n=0.002:d=1.5', '-an', '-f', 'null', '-']).stderr):
         warns.append(f'picture nearly frozen for {float(fd):.1f}s from {float(f0):.1f}s (static shot? add motion)')
-    for s0, sd in re.findall(r'silence_start: ([\d.]+)[\s\S]*?silence_duration: ([\d.]+)', sh(['ffmpeg', '-hide_banner', '-i', str(v), '-af', 'silencedetect=n=-48dB:d=2', '-vn', '-f', 'null', '-']).stderr):
-        warns.append(f'silence {float(sd):.1f}s from {float(s0):.1f}s (missing ambience/music?)')
+    if not silent_draft:
+        for s0, sd in re.findall(r'silence_start: ([\d.]+)[\s\S]*?silence_duration: ([\d.]+)', sh(['ffmpeg', '-hide_banner', '-i', str(v), '-af', 'silencedetect=n=-48dB:d=2', '-vn', '-f', 'null', '-']).stderr):
+            warns.append(f'silence {float(sd):.1f}s from {float(s0):.1f}s (missing ambience/music?)')
     for sc in tl['scenes']:
         for ln in sc['lines']:
             for c in ln['cues']:

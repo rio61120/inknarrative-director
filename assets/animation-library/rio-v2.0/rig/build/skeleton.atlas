@@ -1,0 +1,134 @@
+../images/pants.png
+size: 590, 675
+filter: Linear, Linear
+pma: false
+pants
+bounds: 0, 0, 590, 675
+offsets: 0, 0, 590, 675
+rotate: 0
+
+../images/torso.png
+size: 423, 492
+filter: Linear, Linear
+pma: false
+torso
+bounds: 0, 0, 423, 492
+offsets: 0, 0, 423, 492
+rotate: 0
+
+../images/arm_l_upper.png
+size: 220, 239
+filter: Linear, Linear
+pma: false
+arm_l_upper
+bounds: 0, 0, 220, 239
+offsets: 0, 0, 220, 239
+rotate: 0
+
+../images/arm_l_fore.png
+size: 233, 223
+filter: Linear, Linear
+pma: false
+arm_l_fore
+bounds: 0, 0, 233, 223
+offsets: 0, 0, 233, 223
+rotate: 0
+
+../images/arm_l_hand.png
+size: 179, 191
+filter: Linear, Linear
+pma: false
+arm_l_hand
+bounds: 0, 0, 179, 191
+offsets: 0, 0, 179, 191
+rotate: 0
+
+../images/arm_r_upper.png
+size: 105, 160
+filter: Linear, Linear
+pma: false
+arm_r_upper
+bounds: 0, 0, 105, 160
+offsets: 0, 0, 105, 160
+rotate: 0
+
+../images/arm_r_fore.png
+size: 248, 189
+filter: Linear, Linear
+pma: false
+arm_r_fore
+bounds: 0, 0, 248, 189
+offsets: 0, 0, 248, 189
+rotate: 0
+
+../images/arm_r_hand.png
+size: 182, 173
+filter: Linear, Linear
+pma: false
+arm_r_hand
+bounds: 0, 0, 182, 173
+offsets: 0, 0, 182, 173
+rotate: 0
+
+../images/head.png
+size: 491, 397
+filter: Linear, Linear
+pma: false
+head
+bounds: 0, 0, 491, 397
+offsets: 0, 0, 491, 397
+rotate: 0
+
+../images/eyes_closed.png
+size: 148, 107
+filter: Linear, Linear
+pma: false
+eyes_closed
+bounds: 0, 0, 148, 107
+offsets: 0, 0, 148, 107
+rotate: 0
+
+../images/eyes_half.png
+size: 140, 47
+filter: Linear, Linear
+pma: false
+eyes_half
+bounds: 0, 0, 140, 47
+offsets: 0, 0, 140, 47
+rotate: 0
+
+../images/mouth_open_small.png
+size: 58, 26
+filter: Linear, Linear
+pma: false
+mouth_open_small
+bounds: 0, 0, 58, 26
+offsets: 0, 0, 58, 26
+rotate: 0
+
+../images/mouth_open_wide.png
+size: 58, 37
+filter: Linear, Linear
+pma: false
+mouth_open_wide
+bounds: 0, 0, 58, 37
+offsets: 0, 0, 58, 37
+rotate: 0
+
+../images/mouth_round.png
+size: 58, 33
+filter: Linear, Linear
+pma: false
+mouth_round
+bounds: 0, 0, 58, 33
+offsets: 0, 0, 58, 33
+rotate: 0
+
+../images/mouth_smile.png
+size: 58, 24
+filter: Linear, Linear
+pma: false
+mouth_smile
+bounds: 0, 0, 58, 24
+offsets: 0, 0, 58, 24
+rotate: 0

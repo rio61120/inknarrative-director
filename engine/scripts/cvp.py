@@ -173,6 +173,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest='cmd', required=True)
     p = sub.add_parser('assets'); p.add_argument('library'); g=p.add_mutually_exclusive_group(required=True); g.add_argument('--query'); g.add_argument('--register'); g.add_argument('--review')
+    p = sub.add_parser('lipsync'); p.add_argument('audio', nargs='+'); p.add_argument('--at', type=float, nargs='+', help='scene start time of each audio file, default 0'); p.add_argument('--fps', type=int, default=30)
     p = sub.add_parser('generate-scenes'); p.add_argument('src'); p.add_argument('--out', required=True); p.add_argument('--directions'); p.add_argument('--retries', type=int, default=1); p.add_argument('--batch-size', type=int, default=1)
     p = sub.add_parser('review-scene'); p.add_argument('work'); p.add_argument('scene'); p.add_argument('--visual', choices=['PASS','FAIL','NOT_REVIEWED'], required=True); p.add_argument('--motion', choices=['PASS','FAIL','NOT_REVIEWED'], required=True); p.add_argument('--continuity', choices=['PASS','FAIL','NOT_REVIEWED'], required=True); p.add_argument('--evidence', required=True)
     p = sub.add_parser('validate'); p.add_argument('src'); p.add_argument('--json', action='store_true')
@@ -194,6 +195,11 @@ def main():
         if a.cmd == 'assets':
             record=json.loads(Path(a.query or a.register or a.review).read_text())
             return out({'matches':asset_library.find(a.library,record)} if a.query else asset_library.review(a.library,record) if a.review else asset_library.register(a.library,record))
+        if a.cmd == 'lipsync':
+            from engine import lipsync
+            starts = a.at or [0.0] * len(a.audio)
+            if len(starts) != len(a.audio): raise ValueError('--at needs one start time per audio file')
+            return out({'rig_mouth': lipsync.merge([lipsync.schedule(f, t, a.fps) for f, t in zip(a.audio, starts)])})
         if a.cmd == 'generate-scenes':
             with tempfile.TemporaryDirectory(prefix='cvp-scenes-') as extracted:
                 pkg = package.open_package(a.src, extracted)

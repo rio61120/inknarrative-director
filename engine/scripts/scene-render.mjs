@@ -17,7 +17,7 @@ const discovery=spawnSync('python3',['-B','-c',"import json,sys;sys.path.insert(
 if(discovery.status)throw new Error(discovery.stderr);
 const renderer=JSON.parse(discovery.stdout);if(!renderer.supported)throw new Error(renderer.error);
 const browser=process.env.HYPERFRAMES_BROWSER_PATH||process.env.CHROME_PATH||'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';if(!existsSync(browser))throw new Error('Installed Chrome is required');
-const roots={runtime:join(skill,'runtime'),node_modules:join(skill,'node_modules'),pkg};
+const roots={runtime:join(skill,'runtime'),node_modules:join(skill,'node_modules'),rigplay:join(skill,'..','tools/rig-animation/node_modules/@rig-c/play/dist'),pkg};
 const server=http.createServer((req,res)=>{
   try{
     const pathname=decodeURIComponent(new URL(req.url,'http://local').pathname);

@@ -42,6 +42,19 @@ The published core-only CLI in this version refuses standalone `validate` despit
 
 ## Current integration boundary
 
-Compiler, skills and independent browser player are installed. Rio's existing partial-shoulder production descriptor is preserved; this installation does not magically provide missing limb art, a full character rig or new motion presets. The existing producer still renders DOM/GSAP layers; a rig-c model-to-HyperFrames scene adapter is not wired yet. Keep HyperFrames required for eventual capture/final composition and never claim installation alone completes that adapter.
+Compiler, skills and independent browser player are installed, and layered scenes accept `kind: "rig"` layers that play a built rig under HyperFrames capture. Rio's rig is a draft (see below); installation alone does not provide missing limb art or new motion presets. Keep HyperFrames required for eventual capture/final composition and never claim installation alone completes that adapter.
 
 For future rig work: resolve the shared catalog first, prepare only missing production parts with hidden overlap art, build a reusable Rio rig and reviewed motions, and register results in assets/animation-library/. Keep original character master, historical episodes and TTS/cache/quota settings intact. No new paid model/services are authorized by this installation.
+
+## Rio V2.0 rig (draft, REVIEW_REQUIRED)
+
+`assets/animation-library/rio-v2.0/rig/` holds a first skeletal rig built only from Rio's existing production art; no image generation or paid service was used.
+
+- Parts: `scripts/build_rio_rig_parts.mjs` cuts `poses/neutral-draft.png` and `parts/body.png` into pants, torso, head and, per arm, upper arm / forearm / hand. Arms are the solid regions where the two images differ; the rest is cut by line with a few pixels of overlap. At rest the stack reproduces the pose (about 4% of pixels differ, mostly thin outline noise between the two source images).
+- Specs: `scripts/build_rio_rig.mjs --out <dir>` writes `rio.rig.json`, `rio.motion.json` and `images/` (parts and trimmed eye/mouth overlays). 10 bones, 11 slots. Build it with the command in "Build and play" using `--profile rig-play`; the gate was 19 measured / 0 failed / 34 skipped.
+- Motions: `idle` (breathing, sway, blink), `talk` (nod, mouth cycle, blink). Arms are never keyed: bending them exposed cut edges, so they ride the torso at the original pose. Eyes and mouth are attachment swaps (`eyes_closed/half`, `mouth_*`) on the head bone.
+- Playback evidence: `node tools/rig-animation/play-rio.mjs --animation talk --fps 30 --out <frames>` loads `skeleton.model.json` in the independent player and writes transparent PNG frames with no requests outside loopback. It is also handy for looking at a motion without rendering a scene.
+
+Lip-sync: scenes can list voice files in `rig_lipsync`; the mouth then follows the recording (engine/references/scene-generation.md). A 6 s test with a real TTS clip rendered through HyperFrames showed the mouth openness per frame tracking the schedule (closed, small, round and wide averaged about 71, 242, 330 and 487 dark pixels in the mouth box). It is a loudness heuristic, so it will not match specific phonemes.
+
+Known limits (also in `character.json` under `rig`): arms are not animated (bending them from the flat art exposed cut edges, so they stay in the original pose and move only with the torso), legs are one static piece (no gait), the hand is one part (no fingers), no eyebrow or gaze control, and fixed three-quarter facing. The rig has been looked at in stills only; motion quality and identity review are NOT_REVIEWED. Scenes can play the rig through the layered-scene adapter (`kind: "rig"`, see engine/references/scene-generation.md); a 6 s test scene with three animations rendered through HyperFrames 0.10.41 (1080x1920, CFR30, 180 frames). Motion and identity review of the result are still NOT_REVIEWED.

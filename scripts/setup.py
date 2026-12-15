@@ -37,7 +37,7 @@ def check():
         print(json.dumps({'status':'MISSING_PREREQUISITES','missing':missing},indent=2));return 1
     run(['node',str(ROOT/'tools/rig-animation/rigc.mjs'),'--version'])
     run(['python3','-B',str(ROOT/'engine/scripts/cvp.py'),'--help'])
-    print(json.dumps({'status':'PASS','chrome':chrome,'tts_calls':0,'note':'Full Rio rig and rig-player/HyperFrames adapter are separate work.'}));return 0
+    print(json.dumps({'status':'PASS','chrome':chrome,'tts_calls':0,'note':'The Rio rig is a draft (see docs/rigging.md); rig layers render through the layered-scene adapter.'}));return 0
 
 
 def main():
