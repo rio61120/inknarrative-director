@@ -1,0 +1,16 @@
+{
+  "name": "rio-rig-animation",
+  "private": true,
+  "type": "module",
+  "description": "Project-local rig-c compiler and independent browser player",
+  "scripts": {
+    "rigc": "node rigc.mjs",
+    "check": "node check-install.mjs",
+    "skills": "node rigc.mjs skills install --dir ../../.agents/skills"
+  },
+  "dependencies": {
+    "@rig-c/core": "3.13.0",
+    "@rig-c/play": "1.32.0",
+    "bun": "1.4.5"
+  }
+}

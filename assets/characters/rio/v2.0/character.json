@@ -1,0 +1,117 @@
+{
+  "id": "rio",
+  "version": "2.0",
+  "project": "rio-verse",
+  "supersedes": "1.0",
+  "identity_lock": true,
+  "canonical_reference": "rio_character_sheet.png",
+  "style": "Hand-drawn cinematic comic cartoon, bold variable ink outlines, warm cel shading, subtle halftone and paper texture, expressive poses, cinematic lighting, layered detailed environments. No baked captions or sound-effect lettering in production illustrations. Preserve Rio’s dark tousled hair, expressive eyes, backward white crown-R cap, yellow hoodie, dark varsity jacket with cream sleeves, dark cargo pants and yellow-white sneakers. Headphones and backpack optional; outfits adapt to story. Avoid glossy 3D rendering and identity drift.",
+  "assets": [
+    {
+      "path": "references/turnaround/front.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/turnaround/three_quarter.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/turnaround/right_profile.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/turnaround/back.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/turnaround/left_profile.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/expressions/happy.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/expressions/surprised.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/expressions/thinking.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/expressions/excited.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/expressions/cool.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/expressions/tired.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/poses/laptop.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/poses/running.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/poses/pointing.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/poses/exploring.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/outfits/scientist.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/outfits/astronaut.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/outfits/explorer.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/outfits/tech.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/outfits/casual.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    },
+    {
+      "path": "references/hero/portrait.png",
+      "type": "reference_crop",
+      "animation_ready": false
+    }
+  ],
+  "reference_only": true
+}

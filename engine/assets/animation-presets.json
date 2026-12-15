@@ -1,0 +1,44 @@
+{
+  "ring": {
+    "rotation": 5,
+    "repeat": 11,
+    "yoyo": true,
+    "ease": "sine.inOut"
+  },
+  "anticipate": {
+    "scaleX": 0.96,
+    "scaleY": 1.03,
+    "ease": "sine.inOut"
+  },
+  "reach": {
+    "rotation": -25,
+    "ease": "power2.inOut"
+  },
+  "retract": {
+    "rotation": 0,
+    "ease": "power2.inOut"
+  },
+  "react": {
+    "rotation": -3,
+    "scaleY": 1.025,
+    "ease": "back.out(1.2)"
+  },
+  "follow_through": {
+    "rotation": 2,
+    "ease": "sine.out"
+  },
+  "blink": {
+    "scaleY": 0.08,
+    "repeat": 1,
+    "yoyo": true,
+    "ease": "sine.inOut"
+  },
+  "drawer_open": {
+    "x": 65,
+    "ease": "power2.inOut"
+  },
+  "drawer_close": {
+    "x": 0,
+    "ease": "power2.inOut"
+  }
+}

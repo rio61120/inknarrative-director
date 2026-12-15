@@ -1,0 +1,4 @@
+interface:
+  display_name: "InkNarrative Director"
+  short_description: "Comic storytelling, reusable animation and narration"
+  default_prompt: "Use $inknarrative-director to turn my story into a 90–120 second Rio Verse animated video using reusable assets, one Vietnamese narrator and quote highlights."

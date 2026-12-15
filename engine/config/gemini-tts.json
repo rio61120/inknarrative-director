@@ -1,0 +1,16 @@
+{
+  "version": "2.3.1",
+  "verified_at": "2026-12-14",
+  "pricing_valid_until": "2026-12-31",
+  "source_urls": ["https://ai.google.dev/gemini-api/docs/speech-generation", "https://ai.google.dev/gemini-api/docs/models", "https://ai.google.dev/gemini-api/docs/pricing", "https://ai.google.dev/gemini-api/docs/rate-limits"],
+  "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+  "audio": {"mime_type": "audio/wav", "sample_rate": 24000, "channels": 1, "sample_width": 2},
+  "voices": ["Zephyr", "Puck", "Charon", "Kore", "Fenrir", "Leda", "Orus", "Aoede", "Callirrhoe", "Autonoe", "Enceladus", "Iapetus", "Umbriel", "Algieba", "Despina", "Erinome", "Algenib", "Rasalgethi", "Laomedeia", "Achernar", "Alnilam", "Schedar", "Gacrux", "Pulcherrima", "Achird", "Zubenelgenubi", "Vindemiatrix", "Sadachbia", "Sadaltager", "Sulafat"],
+  "models": {
+    "gemini-3.8-flash-tts": {"input_token_limit": 8192, "output_token_limit": 16384, "max_speakers": 2, "free_tier_listed": true, "input_usd_per_million": 0.5, "output_usd_per_million": 9.0, "languages": ["vi", "en", "ja", "ko", "de", "fr", "es", "it", "pt", "ru", "ar", "hi", "id", "tr", "th", "sv", "fi", "lt", "sl", "nl", "pl", "uk", "zh", "bn", "ta", "te", "ms", "ur", "fa"]},
+    "gemini-3.8-flash-lite-tts": {"input_token_limit": 8192, "output_token_limit": 16384, "max_speakers": 2, "free_tier_listed": true, "input_usd_per_million": 0.5, "output_usd_per_million": 6.0, "languages": ["vi", "en", "ja", "ko", "de", "fr", "es", "it", "pt", "ru", "ar", "hi", "id", "tr", "nl", "pl", "uk", "zh", "bn", "ta", "te", "ms", "ur", "fa"]}
+  },
+  "language_catalog_scope": "Conservative verified application subset; extend only after consulting the official language table. Language code is a direction preference, not a native API parameter.",
+  "quota": {"automatic_billing": false, "automatic_upgrades": false, "project_quota_api_available": false},
+  "pricing_note": "January 1 2027 standard input/output prices double. Reverify catalog before requests after validity date. No quota or charges can be inferred from these public prices."
+}

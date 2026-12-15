@@ -1,0 +1,42 @@
+{
+  "spec": "cvp-motion/1",
+  "requires": [
+    "left_arm",
+    "right_arm"
+  ],
+  "capability": "shoulder gestures only; no grasp/gait/IK",
+  "actions": [
+    {
+      "target": "left_arm",
+      "at": 0.6,
+      "duration": 0.8,
+      "to": {
+        "rotation": 42
+      }
+    },
+    {
+      "target": "left_arm",
+      "at": 3,
+      "duration": 0.9,
+      "to": {
+        "rotation": 0
+      }
+    },
+    {
+      "target": "right_arm",
+      "at": 0.8,
+      "duration": 0.8,
+      "to": {
+        "rotation": -48
+      }
+    },
+    {
+      "target": "right_arm",
+      "at": 3,
+      "duration": 0.9,
+      "to": {
+        "rotation": 0
+      }
+    }
+  ]
+}

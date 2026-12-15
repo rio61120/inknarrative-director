@@ -1,0 +1,576 @@
+{
+  "spec": "cvp-library/1",
+  "style_id": "cinematic-comic-2.5d",
+  "character": "rio",
+  "version": "2.0",
+  "canonical_master": "assets/characters/rio/v2.0/rio_character_sheet.png",
+  "asset_kind": "production poses and independent prop/environment; NOT a segmented rig",
+  "interactions": {
+    "alarm": "props/alarm.png"
+  },
+  "assets": [
+    {
+      "path": "environments/bedroom-dawn.png",
+      "sha256": "e93cd4a5f62db1ae0271623ffe731abfa53c06d66168fdb9e5bdb42d10f92e1d",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "bedroom",
+        "interior"
+      ],
+      "variants": {
+        "place": "bedroom",
+        "time": "dawn",
+        "weather": "clear",
+        "framing": "wide"
+      },
+      "id": "bedroom-dawn",
+      "kind": "environment"
+    },
+    {
+      "path": "environments/cafe-dusk.png",
+      "sha256": "49f3b775893400a5588324f91d5b3a38b1102fd69682c989c76362c2624ed3b7",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "cafe",
+        "interior"
+      ],
+      "variants": {
+        "place": "cafe",
+        "time": "dusk",
+        "weather": "clear",
+        "framing": "wide"
+      },
+      "id": "cafe-dusk",
+      "kind": "environment"
+    },
+    {
+      "path": "environments/city-evening.png",
+      "sha256": "0744d55871e7475e3e574475d97b83bc877aa797323d85a25365b3259ce4a5de",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "city",
+        "exterior"
+      ],
+      "variants": {
+        "place": "city",
+        "time": "dusk",
+        "weather": "clear",
+        "framing": "wide"
+      },
+      "id": "city-dusk",
+      "kind": "environment"
+    },
+    {
+      "path": "environments/factory-evening.png",
+      "sha256": "96f3b4df996f2c4bb131d1bdcdebf2ddc1da6fb188bc3bf26823546fa91302f7",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "factory",
+        "interior"
+      ],
+      "variants": {
+        "place": "factory",
+        "time": "evening",
+        "weather": "clear",
+        "framing": "wide"
+      },
+      "id": "factory-evening",
+      "kind": "environment"
+    },
+    {
+      "path": "environments/mall-evening.png",
+      "sha256": "109ca797972fdfac33d47c17ee743011061ab8bf0f7237c175b1842717372239",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "mall",
+        "interior"
+      ],
+      "variants": {
+        "place": "mall",
+        "time": "dusk",
+        "weather": "clear",
+        "framing": "wide"
+      },
+      "id": "mall-dusk",
+      "kind": "environment"
+    },
+    {
+      "path": "environments/office-dusk.png",
+      "sha256": "dc0f3ed174e62813c2a43e55a00b9052f8609ea99e7dcfda0cf3113dd4ac9ef7",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "office",
+        "interior"
+      ],
+      "variants": {
+        "place": "office",
+        "time": "dusk",
+        "weather": "clear",
+        "framing": "wide"
+      },
+      "id": "office-dusk",
+      "kind": "environment"
+    },
+    {
+      "path": "props/alarm.png",
+      "sha256": "92eefc7a7a8ff820f754ec0c601c0f5cc477a6bcb15c2f5c62aff89ea1713c4b",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "alarm"
+      ],
+      "variants": {},
+      "id": "alarm",
+      "kind": "prop"
+    },
+    {
+      "path": "props/bag.svg",
+      "sha256": "f02002c5377406b17648685f0948afbcd21614e82102045edf1451db2a5ba63c",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "bag"
+      ],
+      "variants": {},
+      "id": "bag",
+      "kind": "prop"
+    },
+    {
+      "path": "props/book.svg",
+      "sha256": "50e6794092e8afd3285c2c1b27378481a7949ca42133c529fbbf3a31c992f03a",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "book"
+      ],
+      "variants": {},
+      "id": "book",
+      "kind": "prop"
+    },
+    {
+      "path": "props/button.svg",
+      "sha256": "3c3f9905fee3560d7176e5b8472337b6f2b1bbd0f01df95e66cd119dcec2792a",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "button"
+      ],
+      "variants": {},
+      "id": "button",
+      "kind": "prop"
+    },
+    {
+      "path": "props/calendar.svg",
+      "sha256": "505a9036078da32d1884123e6fa995fbfaace7b9cb62b910cfe7d20647cc1039",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "calendar"
+      ],
+      "variants": {},
+      "id": "calendar",
+      "kind": "prop"
+    },
+    {
+      "path": "props/car.svg",
+      "sha256": "8db186e37b6c2483ca63f684d419f236d267d00158097f1da9744fea5b28781b",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "car"
+      ],
+      "variants": {},
+      "id": "car",
+      "kind": "prop"
+    },
+    {
+      "path": "props/clock-hand.svg",
+      "sha256": "c96c8a933e8a7bbb8996f5513c3cbc290d98a2d3a5d3210f593e98ab83d228c3",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "clock-hand"
+      ],
+      "variants": {},
+      "id": "clock-hand",
+      "kind": "prop"
+    },
+    {
+      "path": "props/coffee.svg",
+      "sha256": "b7e3a0b632b358a6931af9d595f181ff260a2ddadda9f59baf6f8334d5a85166",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "coffee"
+      ],
+      "variants": {},
+      "id": "coffee",
+      "kind": "prop"
+    },
+    {
+      "path": "props/crate.svg",
+      "sha256": "ebfbd5841da94398ef6f1c6dbb06b55e9464a1c517557fdd6f84fa50686b6891",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "crate"
+      ],
+      "variants": {},
+      "id": "crate",
+      "kind": "prop"
+    },
+    {
+      "path": "props/gear.svg",
+      "sha256": "ad6fe6ef957156d581866a9059cdbac4575bd30c91930b5b072652f29eeef3da",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "gear"
+      ],
+      "variants": {},
+      "id": "gear",
+      "kind": "prop"
+    },
+    {
+      "path": "props/hourglass.svg",
+      "sha256": "82b91afb7c1a68fcf937defe3b2154a93b1e8aca15d67c5d130c115cd413535d",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "hourglass"
+      ],
+      "variants": {},
+      "id": "hourglass",
+      "kind": "prop"
+    },
+    {
+      "path": "props/monitor.svg",
+      "sha256": "688613876834643d0412952fde11885c9dd84ff6dbead4373d44b7d89516800a",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "monitor"
+      ],
+      "variants": {},
+      "id": "monitor",
+      "kind": "prop"
+    },
+    {
+      "path": "props/page.svg",
+      "sha256": "b3bcdce752cace3c4d539ec2cf85f85e765f132e52344173f05773672561b21c",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "page"
+      ],
+      "variants": {},
+      "id": "page",
+      "kind": "prop"
+    },
+    {
+      "path": "props/phone.svg",
+      "sha256": "62e1cea5899966332fe6cf0be1c00f7d31cf1cac8b461f66111d26ffda402bde",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "phone"
+      ],
+      "variants": {},
+      "id": "phone",
+      "kind": "prop"
+    },
+    {
+      "path": "props/sandbottom.svg",
+      "sha256": "e799515a3ae44ffaf0018c6e7f42f6e33dc13ced78e2c3c50e97330de0abf2c3",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "sandbottom"
+      ],
+      "variants": {},
+      "id": "sandbottom",
+      "kind": "prop"
+    },
+    {
+      "path": "props/sandtop.svg",
+      "sha256": "99a024dc658b9b7490b9f2d87ba69691bba3bc80baac69cc16e467e4634eec9d",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "sandtop"
+      ],
+      "variants": {},
+      "id": "sandtop",
+      "kind": "prop"
+    },
+    {
+      "path": "props/suitcase.svg",
+      "sha256": "39ddbb61fbdd3c7e43c38165613170fbe65e3d702c8f5a27c93d2f377360c44b",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "suitcase"
+      ],
+      "variants": {},
+      "id": "suitcase",
+      "kind": "prop"
+    },
+    {
+      "path": "props/wall-clock.svg",
+      "sha256": "3a6818d0e3e422bf2d6d36b218c5ed45ff93f758a0208d450ac93ef808ad69e7",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "wall-clock"
+      ],
+      "variants": {},
+      "id": "wall-clock",
+      "kind": "prop"
+    },
+    {
+      "path": "rio-v2.0/parts/body.png",
+      "sha256": "8fcceb008de7e298fb20fe1798887d1695e2ee912bb8175c62f7658300a64603",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "rio",
+        "body"
+      ],
+      "variants": {},
+      "id": "rio-v2-body",
+      "kind": "part",
+      "character_id": "rio",
+      "character_version": "2.0"
+    },
+    {
+      "path": "rio-v2.0/poses/neutral-draft.png",
+      "sha256": "112a89fd3eec30836f77db75a87830fee65c8748df7ab8f47659bd37603f482b",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "rio",
+        "neutral-draft"
+      ],
+      "variants": {},
+      "id": "rio-v2-neutral-draft",
+      "kind": "pose",
+      "character_id": "rio",
+      "character_version": "2.0"
+    },
+    {
+      "path": "rio-v2.0/poses/reach-surprised.png",
+      "sha256": "2811a247bc3661b8625f7faa2273532f07acdc4b3ef227e774b51fbfdedbc779",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "rio",
+        "reach-surprised"
+      ],
+      "variants": {},
+      "id": "rio-v2-reach-surprised",
+      "kind": "pose",
+      "character_id": "rio",
+      "character_version": "2.0"
+    },
+    {
+      "path": "supporting/boss.png",
+      "sha256": "d4825999385a6ecb8826a6cada3d8a93082aa4bd0d09ab131b80b871f5f8cdcd",
+      "source": "built-in image_gen reference-based raster or project-native SVG ink/cel illustration",
+      "license": "original",
+      "review": "REVIEW_REQUIRED",
+      "style_id": "cinematic-comic-2.5d",
+      "tags": [
+        "boss",
+        "pointing"
+      ],
+      "variants": {},
+      "id": "boss-pointing",
+      "kind": "pose",
+      "character_id": "boss",
+      "character_version": "1.0"
+    },
+    {
+      "id": "rio-v2-character",
+      "kind": "character",
+      "style_id": "cinematic-comic-2.5d",
+      "character_id": "rio",
+      "character_version": "2.0",
+      "tags": [
+        "rio",
+        "partial-shoulder-cutout"
+      ],
+      "review": "REVIEW_REQUIRED",
+      "path": "rio-v2.0/character.json",
+      "sha256": "48182c88cbfc5fbc045ec211e9c3122cafa4a7cb6d220c67f9e97dff41414c3f",
+      "provenance": {
+        "method": "reuse/extract existing production data",
+        "note": "Production layer geometry extracted from existing RV-C001 s01; source poses/body unchanged; group placement reset for reuse. Partial shoulder cutout only.",
+        "new_image_generation": false
+      }
+    },
+    {
+      "id": "rio-v2-question",
+      "kind": "motion",
+      "style_id": "cinematic-comic-2.5d",
+      "character_id": "rio",
+      "character_version": "2.0",
+      "tags": [
+        "rio",
+        "question"
+      ],
+      "review": "REVIEW_REQUIRED",
+      "requires": [
+        "left_arm",
+        "right_arm"
+      ],
+      "path": "motions/rio-v2-question.json",
+      "sha256": "fdd487e152972a80acc361a1a3d99b09ab51da2ad0f28926e3a3da2206acb0ba",
+      "provenance": {
+        "method": "reuse/extract existing production data",
+        "note": "Reusable shoulder action sequence extracted from existing RV-C001 s20. No new artwork or full-rig claim.",
+        "new_image_generation": false
+      }
+    },
+    {
+      "id": "rio-v2-celebrate",
+      "kind": "motion",
+      "style_id": "cinematic-comic-2.5d",
+      "character_id": "rio",
+      "character_version": "2.0",
+      "tags": [
+        "rio",
+        "celebrate"
+      ],
+      "review": "REVIEW_REQUIRED",
+      "requires": [
+        "left_arm",
+        "right_arm"
+      ],
+      "path": "motions/rio-v2-celebrate.json",
+      "sha256": "6d69176f7305b9f216b0dcc456c99539c37e39dc02214f81a25e272ef995ffd7",
+      "provenance": {
+        "method": "reuse/extract existing production data",
+        "note": "Reusable shoulder action sequence extracted from existing RV-C001 s13. No new artwork or full-rig claim.",
+        "new_image_generation": false
+      }
+    },
+    {
+      "id": "rio-v2-surprised",
+      "kind": "expression",
+      "style_id": "cinematic-comic-2.5d",
+      "character_id": "rio",
+      "character_version": "2.0",
+      "tags": [
+        "rio",
+        "surprised"
+      ],
+      "review": "REVIEW_REQUIRED",
+      "variants": {
+        "scope": "whole-head-overlay"
+      },
+      "path": "rio-v2.0/poses/reach-surprised.png",
+      "sha256": "2811a247bc3661b8625f7faa2273532f07acdc4b3ef227e774b51fbfdedbc779",
+      "provenance": {
+        "method": "reuse/extract existing production data",
+        "note": "Logical whole-head expression alias of existing reach-surprised pose; same physical PNG.",
+        "new_image_generation": false
+      }
+    },
+    {
+      "id": "rio-v2-neutral-face",
+      "kind": "expression",
+      "style_id": "cinematic-comic-2.5d",
+      "character_id": "rio",
+      "character_version": "2.0",
+      "tags": [
+        "rio",
+        "neutral"
+      ],
+      "review": "REVIEW_REQUIRED",
+      "variants": {
+        "scope": "whole-head-overlay"
+      },
+      "path": "rio-v2.0/poses/neutral-draft.png",
+      "sha256": "112a89fd3eec30836f77db75a87830fee65c8748df7ab8f47659bd37603f482b",
+      "provenance": {
+        "method": "reuse/extract existing production data",
+        "note": "Logical whole-head expression alias of existing neutral pose; same physical PNG.",
+        "new_image_generation": false
+      }
+    }
+  ],
+  "known_missing": [
+    "separate eye/eyebrow/mouth sprites",
+    "elbow/wrist/finger articulation",
+    "natural gait; no such motion is claimed by these cutouts"
+  ],
+  "image_generation_calls": 11,
+  "cost_usd": "not exposed by tool",
+  "supporting_cast": {
+    "boss": {
+      "src": "supporting/boss.png",
+      "kind": "static pose, not rig"
+    }
+  },
+  "lookup_policy": "Search exact style/character version/variants before generation; inspect REVIEW_REQUIRED candidates before making duplicates. APPROVED needs actual visual evidence."
+}

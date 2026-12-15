@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  #stage { position: relative; overflow: hidden; background: #000; }
+  #stage > * { position: absolute; inset: 0; }
+  #gl { z-index: 0; }
+  #shade { z-index: 2; mix-blend-mode: multiply; }
+  #light { z-index: 3; mix-blend-mode: screen; }
+  #fx { z-index: 4; }
+  #grain { z-index: 5; mix-blend-mode: overlay; }
+  #text { z-index: 6; pointer-events: none; }
+  .t { position: absolute; left: 0; right: 0; text-align: center; white-space: pre-wrap; transform-origin: 50% 50%;
+       paint-order: stroke fill; -webkit-text-stroke-linejoin: round; line-height: 1.08; }
+  .t .w { display: inline-block; white-space: pre; }
+  .cap { position: absolute; left: 9%; right: 9%; text-align: center; transform-origin: 50% 100%; paint-order: stroke fill; line-height: 1.15; }
+  .cap em { font-style: normal; }
+  .pill { display: inline-block; padding: .18em .6em; border-radius: .4em; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "/node_modules/three/build/three.module.js", "gsap": "/node_modules/gsap/index.js" } }
+</script>
+</head>
+<body>
+<div id="stage"><canvas id="shade"></canvas><canvas id="light"></canvas><canvas id="fx"></canvas><canvas id="grain"></canvas><div id="text"></div></div>
+<script type="module" src="/runtime/player.js"></script>
+</body>
+</html>

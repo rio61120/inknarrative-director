@@ -1,0 +1,1 @@
+Import into the project character library as rio version 2.0. Set this as active for new episodes; preserve V1.0 and historical outputs. Update project style and agent instructions. Keep the universal production skill independent. Validate all paths. Do not treat reference crops as animation layers.

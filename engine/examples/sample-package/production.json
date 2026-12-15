@@ -1,0 +1,129 @@
+{
+  "spec": "cvp/1",
+  "project": {
+    "id": "pip-3am",
+    "title": "Pip and the 3 AM Alarm",
+    "language": "en-US",
+    "logline": "A little robot is woken at 3 AM by a ringing clock, chases the signal to the rooftop and discovers it is a birthday surprise for his cat.",
+    "tone": "playful, warm, a little absurd"
+  },
+  "output": { "aspect": "9:16", "fps": 30, "target_duration": [10, 18], "captions": "both", "safe_area": "social" },
+  "style": {
+    "look": "flat vector cartoon with soft gradients and rim light",
+    "palette": ["#36c2b4", "#ff5d8f", "#ffd23f", "#1b2150", "#fff8ec"],
+    "grade": "vivid",
+    "grain": 0.1,
+    "vignette": 0.3,
+    "fonts": { "display": "google:Fredoka", "caption": "google:Fredoka" },
+    "caption": { "color": "#FFFFFF", "stroke": "#1b1430", "highlight": "#FFD23F", "position": "bottom" }
+  },
+  "characters": {
+    "pip": {
+      "name": "Pip",
+      "description": "small friendly robot, white head with dark visor and cyan LED eyes, teal body, pink antenna",
+      "height": 0.36,
+      "facing": "right",
+      "rig": {
+        "canvas": [600, 900],
+        "parts": [
+          { "id": "body", "src": "assets/characters/pip/body.svg", "pivot": [300, 880] },
+          { "id": "arm_l", "src": "assets/characters/pip/arm_l.svg", "pivot": [141, 480], "parent": "body" },
+          { "id": "arm_r", "src": "assets/characters/pip/arm_r.svg", "pivot": [459, 480], "parent": "body" },
+          { "id": "head", "src": "assets/characters/pip/head.svg", "pivot": [300, 440], "parent": "body" },
+          { "id": "eyes", "src": "assets/characters/pip/eyes.svg", "blink": "assets/characters/pip/eyes_closed.svg", "pivot": [300, 265], "parent": "head" },
+          { "id": "mouth", "src": "assets/characters/pip/mouth.svg", "talk": "assets/characters/pip/mouth_open.svg", "pivot": [300, 325], "parent": "head" }
+        ],
+        "idle": [ { "part": "head", "rot": 2, "period": 3.2 }, { "part": "arm_l", "rot": 4, "period": 2.4 }, { "part": "arm_r", "rot": -4, "period": 2.8 } ]
+      },
+      "voice": { "voice_name": "Puck", "personality": "curious, upbeat, a bit dramatic", "age": "child-like", "pace": "quick" }
+    },
+    "mochi": {
+      "name": "Mochi",
+      "description": "round white cat with blue eyes and pink ears",
+      "height": 0.13,
+      "facing": "right",
+      "poses": {
+        "sit": "assets/characters/mochi/sit.png",
+        "sit_blink": "assets/characters/mochi/sit_blink.png",
+        "shock": "assets/characters/mochi/shock.png"
+      }
+    }
+  },
+  "props": { "clock": { "src": "assets/props/clock.svg", "height": 0.085 } },
+  "audio": {
+    "voice": { "mode": "files" },
+    "music": [ { "id": "bgm", "src": "lib:music_carefree", "gain_db": -21, "from_scene": "s1", "to_scene": "s3", "fade_in": 0.3, "fade_out": 1.5, "duck": true } ],
+    "master": { "lufs": -14, "true_peak": -1.5 }
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "purpose": "hook",
+      "notes": "Cold open: the clock is already screaming, the cat panics, Pip slides in confused.",
+      "hold": 0.5,
+      "layers": [
+        { "src": "assets/scenes/s1/plate.png", "depth": 0 },
+        { "src": "assets/scenes/s1/near.png", "depth": 3, "blur": 0.5 }
+      ],
+      "camera": { "move": "push_in", "intensity": 0.6, "target": [0.5, 0.62], "shake": [ { "t": 0.15, "dur": 0.5, "amp": 0.7 } ] },
+      "light": { "preset": "night", "intensity": 0.8, "from": [0.76, 0.2] },
+      "vfx": [ { "type": "dust", "intensity": 0.3 } ],
+      "actors": [
+        { "character": "mochi", "pose": "sit", "at": [0.22, 0.63], "depth": 0.8,
+          "actions": [ { "t": 0.3, "do": "pose", "pose": "shock" }, { "t": 0.3, "do": "jump" }, { "t": 1.4, "do": "pose", "pose": "sit" } ] },
+        { "character": "pip", "pose": "rig", "at": [0.56, 0.87], "depth": 1.2, "facing": "left",
+          "actions": [ { "t": 0.5, "do": "enter", "from": "right" }, { "t": 1.3, "do": "rig", "part": "arm_r", "rot": -70, "dur": 0.3 }, { "t": 1.3, "do": "rig", "part": "head", "rot": -8, "dur": 0.3 } ] }
+      ],
+      "props": [ { "prop": "clock", "at": [0.83, 0.68], "depth": 0.9, "actions": [ { "t": 0.0, "do": "pop" }, { "t": 0.2, "do": "shake", "dur": 1.0 } ] } ],
+      "dialogue": [ { "id": "l1", "speaker": "pip", "text": "Why is my alarm ringing at three A M?", "emotion": "sleepy, confused", "at": 1.3, "file": "audio/voice/l1.wav" } ],
+      "text": [ { "text": "3:00 AM", "t": 0.15, "dur": 1.2, "style": "stamp", "at": "top" } ],
+      "sfx": [ { "src": "lib:phone_ping", "t": 0.1, "gain_db": -6 }, { "src": "lib:phone_ping", "t": 0.55, "gain_db": -7 }, { "src": "lib:comedic_impact", "t": 0.3, "gain_db": -8 }, { "src": "lib:whoosh", "t": 0.5, "gain_db": -10 } ]
+    },
+    {
+      "id": "s2",
+      "purpose": "turn",
+      "notes": "Rooftop. The signal is coming from the sky. Lateral move for strong parallax.",
+      "hold": 0.4,
+      "transition": { "type": "whip_right", "duration": 0.35 },
+      "layers": [
+        { "src": "assets/scenes/s2/plate.svg", "depth": 0 },
+        { "src": "assets/scenes/s2/neon.webm", "depth": 2.7, "loop": true }
+      ],
+      "depth_map": "assets/scenes/s2/plate_depth.png",
+      "camera": { "move": "truck_left", "intensity": 0.7 },
+      "light": { "preset": "neon", "intensity": 0.55 },
+      "vfx": [ { "type": "rain", "intensity": 0.45 } ],
+      "actors": [
+        { "character": "pip", "pose": "rig", "at": [0.5, 0.9], "depth": 1.5, "height": 0.42,
+          "actions": [ { "t": 0.3, "do": "tilt", "deg": -6 }, { "t": 1.1, "do": "rig", "part": "arm_l", "rot": 110, "dur": 0.35 }, { "t": 2.7, "do": "hop" } ] }
+      ],
+      "dialogue": [ { "id": "l2", "speaker": "pip", "text": "Wait. It's not an alarm. It's a *message* from the sky!", "emotion": "whispering, then amazed", "at": 0.4, "file": "audio/voice/l2.wav" } ],
+      "text": [ { "text": "A MESSAGE?!", "t": 2.6, "dur": 1.2, "style": "kinetic", "at": "top" } ],
+      "sfx": [ { "src": "lib:whoosh", "t": 0.0, "gain_db": -8 }, { "src": "lib:ui_pop", "t": 2.7, "gain_db": -10 } ]
+    },
+    {
+      "id": "s3",
+      "purpose": "payoff",
+      "notes": "Sunrise reveal: it was a birthday surprise. Warm light, confetti, the cat finally smiles.",
+      "hold": 1.6,
+      "transition": { "type": "dip_white", "duration": 0.5 },
+      "layers": [
+        { "src": "assets/scenes/s3/sunrise.mp4", "depth": 0, "loop": true },
+        { "src": "assets/scenes/s3/flowers.svg", "depth": 2.2 }
+      ],
+      "camera": { "move": "crane_up", "intensity": 0.6 },
+      "light": { "preset": "golden", "intensity": 0.75, "from": [0.5, 0.55] },
+      "vfx": [ { "type": "confetti", "intensity": 0.6, "t": 1.0 }, { "type": "sparkles", "intensity": 0.5 } ],
+      "actors": [
+        { "character": "pip", "pose": "rig", "at": [0.36, 0.88], "depth": 1.3,
+          "actions": [ { "t": 0.0, "do": "enter", "from": "left" }, { "t": 1.0, "do": "rig", "part": "arm_r", "rot": -120, "dur": 0.3, "repeat": 3, "yoyo": true }, { "t": 1.0, "do": "jump" } ] },
+        { "character": "mochi", "pose": "sit", "at": [0.68, 0.9], "depth": 1.4, "height": 0.15, "facing": "left",
+          "actions": [ { "t": 0.2, "do": "pop" }, { "t": 1.4, "do": "hop" } ] }
+      ],
+      "dialogue": [ { "id": "l3", "speaker": "pip", "text": "Happy birthday, Mochi!", "emotion": "joyful, shouting", "at": 0.7, "file": "audio/voice/l3.wav" } ],
+      "text": [ { "text": "HAPPY BIRTHDAY", "t": 1.4, "dur": 2.2, "style": "title", "at": "top" } ],
+      "sfx": [ { "src": "lib:ui_pop", "t": 0.2, "gain_db": -8 }, { "src": "lib:rimshot", "t": 1.0, "gain_db": -6 } ]
+    }
+  ],
+  "credits": ["Sample package: original artwork and voice (CC0)."]
+}
