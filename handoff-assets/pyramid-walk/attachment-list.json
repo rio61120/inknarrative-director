@@ -1,0 +1,42 @@
+{
+  "references/rio_character_sheet.png": {
+    "sha256": "d5e087b12b21358fc6cb6053c414fd1a4937fd8c3c8112d5d430c2f0a0be1893",
+    "bytes": 2795790
+  },
+  "references/turnaround/front.png": {
+    "sha256": "f549452fcda690f072de2f57f5e4224c90b7ac52b024cfa016a249e97ac23cfe",
+    "bytes": 113101
+  },
+  "references/turnaround/three_quarter.png": {
+    "sha256": "a16db83cd2af18567d18a9866f9acee5cd56d1a792d36f06a790257bd103439e",
+    "bytes": 114722
+  },
+  "references/turnaround/right_profile.png": {
+    "sha256": "7952733670e9cbef9ebc366a809d205e3196cb5ac75e3cfed5179aaa53bd707a",
+    "bytes": 107264
+  },
+  "references/turnaround/left_profile.png": {
+    "sha256": "fa8abd310c5c79dd8af809a021715d0c63c5428a6bc68ed40740ca4dfe32347c",
+    "bytes": 115952
+  },
+  "references/turnaround/back.png": {
+    "sha256": "caff6c0f719547dbf1f20ee88830f45213f3ca21b629f21f15df6e073b2e7251",
+    "bytes": 111021
+  },
+  "references/poses/running.png": {
+    "sha256": "715cc23b57f967cdf7c8fb902b5bfe8acd645306d39d8123020a133991ee637c",
+    "bytes": 96659
+  },
+  "references/environment-style.png": {
+    "sha256": "0744d55871e7475e3e574475d97b83bc877aa797323d85a25365b3259ce4a5de",
+    "bytes": 3577760
+  },
+  "references/pose-canvas-neutral.png": {
+    "sha256": "112a89fd3eec30836f77db75a87830fee65c8748df7ab8f47659bd37603f482b",
+    "bytes": 2113591
+  },
+  "prompt.md": {
+    "sha256": "258a185ff420d6700298af12e16d5ea23b8898590e9d908005e44a172cf64b05",
+    "bytes": 5302
+  }
+}

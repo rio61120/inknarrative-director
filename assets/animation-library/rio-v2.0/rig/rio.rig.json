@@ -1,0 +1,228 @@
+{
+ "spec": "rigc-rig/1",
+ "name": "rio-v2",
+ "images": "images",
+ "skeleton": {
+  "x": -512,
+  "y": 0,
+  "width": 1024,
+  "height": 1536
+ },
+ "bones": [
+  {
+   "name": "root"
+  },
+  {
+   "name": "hip",
+   "parent": "root",
+   "x": 0,
+   "y": 656
+  },
+  {
+   "name": "torso",
+   "parent": "hip",
+   "x": 0,
+   "y": 20
+  },
+  {
+   "name": "head",
+   "parent": "torso",
+   "x": 3,
+   "y": 440
+  },
+  {
+   "name": "arm_l_upper",
+   "parent": "torso",
+   "x": -142,
+   "y": 355
+  },
+  {
+   "name": "arm_l_fore",
+   "parent": "arm_l_upper",
+   "x": -70,
+   "y": -155
+  },
+  {
+   "name": "arm_l_hand",
+   "parent": "arm_l_fore",
+   "x": -104,
+   "y": -132
+  },
+  {
+   "name": "arm_r_upper",
+   "parent": "torso",
+   "x": 143,
+   "y": 345
+  },
+  {
+   "name": "arm_r_fore",
+   "parent": "arm_r_upper",
+   "x": 65,
+   "y": -140
+  },
+  {
+   "name": "arm_r_hand",
+   "parent": "arm_r_fore",
+   "x": 92,
+   "y": -145
+  }
+ ],
+ "slots": [
+  {
+   "name": "pants",
+   "bone": "hip",
+   "attachment": "pants"
+  },
+  {
+   "name": "torso",
+   "bone": "torso",
+   "attachment": "torso"
+  },
+  {
+   "name": "arm_l_upper",
+   "bone": "arm_l_upper",
+   "attachment": "arm_l_upper"
+  },
+  {
+   "name": "arm_l_fore",
+   "bone": "arm_l_fore",
+   "attachment": "arm_l_fore"
+  },
+  {
+   "name": "arm_l_hand",
+   "bone": "arm_l_hand",
+   "attachment": "arm_l_hand"
+  },
+  {
+   "name": "arm_r_upper",
+   "bone": "arm_r_upper",
+   "attachment": "arm_r_upper"
+  },
+  {
+   "name": "arm_r_fore",
+   "bone": "arm_r_fore",
+   "attachment": "arm_r_fore"
+  },
+  {
+   "name": "arm_r_hand",
+   "bone": "arm_r_hand",
+   "attachment": "arm_r_hand"
+  },
+  {
+   "name": "head",
+   "bone": "head",
+   "attachment": "head"
+  },
+  {
+   "name": "eyes",
+   "bone": "head",
+   "attachment": null
+  },
+  {
+   "name": "mouth",
+   "bone": "head",
+   "attachment": null
+  }
+ ],
+ "skins": {
+  "default": {
+   "pants": {
+    "pants": {
+     "image": "pants.png",
+     "x": 0,
+     "y": -302.5
+    }
+   },
+   "torso": {
+    "torso": {
+     "image": "torso.png",
+     "x": -23.5,
+     "y": 234
+    }
+   },
+   "arm_l_upper": {
+    "arm_l_upper": {
+     "image": "arm_l_upper.png",
+     "x": -22,
+     "y": -91.5
+    }
+   },
+   "arm_l_fore": {
+    "arm_l_fore": {
+     "image": "arm_l_fore.png",
+     "x": -48.5,
+     "y": -55.5
+    }
+   },
+   "arm_l_hand": {
+    "arm_l_hand": {
+     "image": "arm_l_hand.png",
+     "x": -45.5,
+     "y": -50.5
+    }
+   },
+   "arm_r_upper": {
+    "arm_r_upper": {
+     "image": "arm_r_upper.png",
+     "x": 41.5,
+     "y": -106
+    }
+   },
+   "arm_r_fore": {
+    "arm_r_fore": {
+     "image": "arm_r_fore.png",
+     "x": 68,
+     "y": -78.5
+    }
+   },
+   "arm_r_hand": {
+    "arm_r_hand": {
+     "image": "arm_r_hand.png",
+     "x": 48,
+     "y": -36.5
+    }
+   },
+   "head": {
+    "head": {
+     "image": "head.png",
+     "x": -33.5,
+     "y": 190.5
+    }
+   },
+   "eyes": {
+    "eyes_closed": {
+     "image": "eyes_closed.png",
+     "x": 42,
+     "y": 170.5
+    },
+    "eyes_half": {
+     "image": "eyes_half.png",
+     "x": 42,
+     "y": 194.5
+    }
+   },
+   "mouth": {
+    "mouth_open_small": {
+     "image": "mouth_open_small.png",
+     "x": 75,
+     "y": 87
+    },
+    "mouth_open_wide": {
+     "image": "mouth_open_wide.png",
+     "x": 75,
+     "y": 81.5
+    },
+    "mouth_round": {
+     "image": "mouth_round.png",
+     "x": 75,
+     "y": 83.5
+    },
+    "mouth_smile": {
+     "image": "mouth_smile.png",
+     "x": 75,
+     "y": 88
+    }
+   }
+  }
+ }
+}

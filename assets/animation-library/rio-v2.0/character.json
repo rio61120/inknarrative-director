@@ -213,16 +213,103 @@
       "poses": {
         "surprised": "rio-v2.0/poses/reach-surprised.png"
       }
+    },
+    {
+      "id": "eyes",
+      "parent": "rio",
+      "role": "face",
+      "src": "parts/rio-v2-face-none/d5efcb10b52e55a3.png",
+      "x": 0,
+      "y": 0,
+      "width": 650,
+      "height": 975,
+      "registered_to": "neutral-draft",
+      "poses": {
+        "open": "parts/rio-v2-face-none/d5efcb10b52e55a3.png",
+        "closed": "parts/rio-v2-face-eyes-closed/6836a99b6f8be859.png",
+        "half": "parts/rio-v2-face-eyes-half/7cc0b3ba8c5b445c.png"
+      }
+    },
+    {
+      "id": "mouth",
+      "parent": "rio",
+      "role": "face",
+      "src": "parts/rio-v2-face-none/d5efcb10b52e55a3.png",
+      "x": 0,
+      "y": 0,
+      "width": 650,
+      "height": 975,
+      "registered_to": "neutral-draft",
+      "poses": {
+        "neutral": "parts/rio-v2-face-none/d5efcb10b52e55a3.png",
+        "open_small": "parts/rio-v2-face-mouth-open-small/d75f38e3339e4da8.png",
+        "open_wide": "parts/rio-v2-face-mouth-open-wide/f87fde415edbf5dd.png",
+        "round": "parts/rio-v2-face-mouth-round/f28a398391f4d8aa.png",
+        "smile": "parts/rio-v2-face-mouth-smile/487c64aa8ae3c045.png"
+      }
     }
   ],
   "capabilities": [
     "two independent shoulder pivots",
-    "neutral/surprised head overlay"
+    "neutral/surprised head overlay",
+    "eye overlay states: open, closed, half (blink)",
+    "mouth overlay states: neutral, open_small, open_wide, round, smile (loudness/lip-sync variants)",
+    "skeletal rig (rig/): head, torso, arms ride the torso (not keyed); idle and talk motions with lip-sync variants"
   ],
   "missing": [
-    "elbow/wrist/finger articulation",
-    "independent eye/eyebrow/mouth states",
-    "natural gait"
+    "arm gestures (elbow/wrist/finger articulation) without visible cuts",
+    "finger articulation",
+    "eyebrow states (brows sit under hair; not delivered)",
+    "eye gaze/pupil movement",
+    "natural gait (legs are one static part)"
   ],
-  "extension_policy": "Search library for compatible expression/part/motion first. Create and register only missing states; preserve face identity and match shared canvas/pivots. Never use master-sheet reference crops as production sprites."
+  "extension_policy": "Search library for compatible expression/part/motion first. Create and register only missing states; preserve face identity and match shared canvas/pivots. Never use master-sheet reference crops as production sprites.",
+  "face_overlay_note": "eyes/mouth overlays are registered to poses/neutral-draft.png; with the whole-head surprised pose the head sits ~8-9 px (1024x1536 space) lower-right, so use them with the neutral head only.",
+  "rig": {
+    "status": "REVIEW_REQUIRED",
+    "kind": "rigc skeleton, rig-play profile",
+    "spec": "rio-v2.0/rig/rio.rig.json",
+    "motion": "rio-v2.0/rig/rio.motion.json",
+    "model": "rio-v2.0/rig/build/skeleton.model.json",
+    "images": "rio-v2.0/rig/images",
+    "bones": [
+      "root",
+      "hip",
+      "torso",
+      "head",
+      "arm_l_upper",
+      "arm_l_fore",
+      "arm_l_hand",
+      "arm_r_upper",
+      "arm_r_fore",
+      "arm_r_hand"
+    ],
+    "animations": [
+      "idle",
+      "talk"
+    ],
+    "attachments": {
+      "eyes": [
+        "eyes_closed",
+        "eyes_half"
+      ],
+      "mouth": [
+        "mouth_open_small",
+        "mouth_open_wide",
+        "mouth_round",
+        "mouth_smile"
+      ]
+    },
+    "build": "node scripts/build_rio_rig.mjs --out <dir>, then rigc build --profile rig-play (docs/rigging.md)",
+    "player": "node tools/rig-animation/play-rio.mjs --animation <name> --fps 30 --out <frames dir>",
+    "known_limits": [
+      "legs and shoes are one static piece (no gait, no weight shift)",
+      "no finger articulation (hand is one part)",
+      "no eyebrow or gaze articulation",
+      "facing is fixed three-quarter right; no turn",
+      "arms are not animated: bending them from the flat art exposes cut edges, so they stay in the original pose and move only with the torso; gestures need new pose art (pose swap) or another source"
+    ],
+    "scene_adapter": "layered scenes: {\"kind\":\"rig\",\"rig\":\"<package folder>\",\"rig_tracks\":[...]} (engine/references/scene-generation.md)",
+    "lipsync_variants": "<animation>__<closed|small|wide|round|smile> for idle and talk: same body motion, mouth held on one shape; scenes pick them from rig_mouth / rig_lipsync"
+  }
 }

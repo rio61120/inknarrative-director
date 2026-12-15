@@ -9,6 +9,8 @@ import subprocess
 import time
 import zipfile
 
+from . import lipsync
+
 SKILL = Path(__file__).resolve().parents[2]
 STATES = ('PENDING', 'GENERATING', 'RENDERING', 'VALIDATING', 'PASS', 'REVIEW_REQUIRED', 'FAILED')
 PRESETS = json.loads((SKILL / 'assets/animation-presets.json').read_text())
@@ -57,8 +59,59 @@ def expand_actions(scene, pkg=None):
     return actions
 
 
+def validate_rig_layer(layer, pkg, duration, errors, missing):
+    """A rig layer plays a rigc build (build/skeleton.model.json + images/) from a package folder on the scene clock."""
+    lid, assets, ok = layer.get('id'), [], False
+    try:
+        folder = file_path(pkg, layer.get('rig') or '')
+    except (ValueError, TypeError) as exc:
+        errors.append(f'{lid}: {exc}'); return False, assets
+    model = folder / 'build' / 'skeleton.model.json'
+    if not model.is_file():
+        missing.append(f"{layer['rig'].rstrip('/')}/build/skeleton.model.json"); return False, assets
+    base = layer['rig'].rstrip('/')
+    assets += [f'{base}/build/skeleton.model.json', *(f'{base}/images/{p.name}' for p in sorted((folder / 'images').glob('*.png')))]
+    try: names = {a['name']: a['duration'] for a in json.loads(model.read_text())['animations']}
+    except (ValueError, KeyError, TypeError): errors.append(f'{lid}: unreadable rig model'); return False, assets
+    tracks = layer.get('rig_tracks')
+    if not isinstance(tracks, list) or not tracks: errors.append(f'{lid}: rig_tracks required'); return False, assets
+    last = -1
+    for t in tracks:
+        at = t.get('at') if isinstance(t, dict) else None
+        if not isinstance(at, (int, float)) or isinstance(at, bool) or not math.isfinite(at) or at < 0 or at <= last or (isinstance(duration, (int, float)) and at >= duration):
+            errors.append(f'{lid}: rig_tracks need strictly increasing "at" inside the scene'); return False, assets
+        last = at
+        if t.get('animation') not in names: errors.append(f"{lid}: unknown rig animation {t.get('animation')}"); return False, assets
+        for key in ('speed', 'offset'):
+            if key in t and (not isinstance(t[key], (int, float)) or isinstance(t[key], bool) or not math.isfinite(t[key]) or (key == 'speed' and t[key] <= 0)): errors.append(f'{lid}: invalid rig {key}')
+        if 'loop' in t and not isinstance(t['loop'], bool): errors.append(f'{lid}: rig loop must be boolean')
+    mouth = layer.get('rig_mouth')
+    if mouth is not None:
+        prev = -1
+        if not isinstance(mouth, list): errors.append(f'{lid}: rig_mouth must be a list')
+        else:
+            for m in mouth:
+                at = m.get('at') if isinstance(m, dict) else None
+                if not isinstance(m, dict) or m.get('state') not in (*lipsync.STATES, 'smile'):
+                    errors.append(f'{lid}: rig_mouth state must be one of {(*lipsync.STATES, "smile")}'); break
+                if not isinstance(at, (int, float)) or isinstance(at, bool) or not math.isfinite(at) or at < prev:
+                    errors.append(f'{lid}: rig_mouth needs non-decreasing "at"'); break
+                prev = at
+    for use in layer.get('rig_lipsync') or []:
+        try:
+            path = file_path(pkg, use['audio']); assets.append(use['audio'])
+            if not path.is_file(): missing.append(use['audio'])
+            if not isinstance(use.get('at', 0), (int, float)) or isinstance(use.get('at', 0), bool) or not math.isfinite(use.get('at', 0)) or use.get('at', 0) < 0: errors.append(f'{lid}: invalid rig_lipsync at')
+        except (ValueError, KeyError, TypeError) as exc: errors.append(f'{lid}: rig_lipsync needs audio and at ({exc})')
+    for key in ('rig_origin', 'rig_canvas'):
+        v = layer.get(key)
+        if v is not None and (not isinstance(v, list) or len(v) != 2 or any(not isinstance(n, (int, float)) or isinstance(n, bool) or not math.isfinite(n) or n <= 0 for n in v)): errors.append(f'{lid}: invalid {key}')
+    return True, assets
+
+
 def validate_scene(scene, pkg):
     errors, missing, ids, asset_paths = [], [], {}, []
+    rigs_acting = False
     duration = scene.get('duration')
     if not isinstance(duration, (int,float)) or isinstance(duration,bool) or not math.isfinite(duration) or not 5 <= duration <= 8:
         errors.append('duration must be 5–8 seconds')
@@ -90,7 +143,10 @@ def validate_scene(scene, pkg):
         if layer.get('parent') and layer['parent'] not in ids: errors.append(f'{lid}: parent must be listed first')
         ids[lid] = layer
         if layer.get('role') not in ROLES: errors.append(f'{lid}: unsupported role')
-        if not layer.get('src') and layer.get('kind') != 'group': errors.append(f'{lid}: src required')
+        if layer.get('kind') == 'rig':
+            rig_ok, rig_assets = validate_rig_layer(layer, pkg, duration, errors, missing)
+            asset_paths.extend(rig_assets); rigs_acting = rigs_acting or rig_ok
+        elif not layer.get('src') and layer.get('kind') != 'group': errors.append(f'{lid}: src required')
         for src in [layer.get('src'), *(layer.get('poses') or {}).values()]:
             if src:
                 asset_paths.append(src)
@@ -108,7 +164,7 @@ def validate_scene(scene, pkg):
         for key in ('x','y','width','height'):
             value = layer.get(key,0 if key in ('x','y') else None)
             if not isinstance(value,(int,float)) or isinstance(value,bool) or not math.isfinite(value) or (key in ('width','height') and value<=0): errors.append(f'{lid}: invalid {key}')
-    meaningful = False
+    meaningful = rigs_acting
     for a in actions:
         target = ids.get(a.get('target'))
         if not target: errors.append(f'unknown action target {a.get("target")}')
@@ -136,7 +192,7 @@ def fingerprint(scene, pkg):
     h=hashlib.sha256(json.dumps(scene,sort_keys=True).encode())
     for src in validate_scene(scene,pkg)['assets']:
         path=file_path(pkg,src);h.update(src.encode());h.update(path.read_bytes() if path.is_file() else b'MISSING')
-    for path in [Path(__file__),SKILL/'scripts/scene-render.mjs',SKILL/'scripts/scene-media.mjs',SKILL/'runtime/layered-player.html',SKILL/'runtime/layered-player.js',SKILL/'runtime/hyperframes/bridge.js',SKILL/'assets/animation-presets.json']:
+    for path in [Path(__file__),SKILL/'scripts/scene-render.mjs',SKILL/'scripts/engine/lipsync.py',SKILL/'scripts/scene-media.mjs',SKILL/'runtime/layered-player.html',SKILL/'runtime/layered-player.js',SKILL/'runtime/hyperframes/bridge.js',SKILL.parent/'tools/rig-animation/node_modules/@rig-c/play/package.json',SKILL/'assets/animation-presets.json']:
         if path.is_file():h.update(path.read_bytes())
     return h.hexdigest()
 
@@ -150,9 +206,21 @@ def output_hashes(work,sid,names=('action.mp4',)):
     return {name:hashlib.sha256((folder/name).read_bytes()).hexdigest() for name in names if (folder/name).is_file()}
 
 
+def expand_lipsync(scene,pkg,fps=30):
+    """Rig layers with rig_lipsync [{audio, at}] get rig_mouth computed from those voice files (energy heuristic, deterministic)."""
+    layers=[]
+    for layer in scene.get('layers',[]):
+        if layer.get('kind')=='rig' and layer.get('rig_lipsync'):
+            parts=[lipsync.schedule(file_path(pkg,u['audio']),u.get('at',0),fps) for u in layer['rig_lipsync']]
+            layer={**layer,'rig_mouth':lipsync.merge([*parts,*([layer['rig_mouth']] if layer.get('rig_mouth') else [])])}
+            layer.pop('rig_lipsync')
+        layers.append(layer)
+    return {**scene,'layers':layers}
+
+
 def render_scene(scene,pkg,work):
     scene_file=work/'scene-inputs'/(scene['id']+'.json')
-    prepared={**scene,'actions':expand_actions(scene,pkg)}
+    prepared={**expand_lipsync(scene,pkg),'actions':expand_actions(scene,pkg)}
     prepared.pop('action_sets',None)
     save(scene_file,prepared)
     result=subprocess.run(['node',str(SKILL/'scripts/scene-render.mjs'),'--pkg',str(pkg),'--scene',str(scene_file),'--out',str(work/'package/assets/scenes'/scene['id'])],capture_output=True,text=True)

@@ -94,7 +94,7 @@
     "renderer": {
       "required": "HyperFrames",
       "available": "Pinned HyperFrames in engine/node_modules; local rig-c and independent player in tools/rig-animation",
-      "status": "HyperFrames capture integrated for DOM/GSAP layers. Rig-c installed and tested; full Rio skeleton and model-to-HyperFrames adapter not built.",
+      "status": "HyperFrames capture integrated for DOM/GSAP layers and for rig layers (kind rig, independent @rig-c/play). Rig-c installed and tested; Rio has a draft upper-body rig, no full skeleton or gait.",
       "silent_fallback_allowed": false
     },
     "render": {

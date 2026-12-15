@@ -557,12 +557,307 @@
         "note": "Logical whole-head expression alias of existing neutral pose; same physical PNG.",
         "new_image_generation": false
       }
+    },
+    {
+      "id": "rio-v2-face-eyes-closed",
+      "kind": "part",
+      "style_id": "cinematic-comic-2.5d",
+      "character_id": "rio",
+      "character_version": "2.0",
+      "variants": {
+        "feature": "eyes",
+        "state": "closed",
+        "registered_to": "rio-v2-neutral-draft"
+      },
+      "tags": [
+        "rio",
+        "face",
+        "eyes",
+        "closed"
+      ],
+      "review": "REVIEW_REQUIRED",
+      "provenance": {
+        "method": "procedural SVG ink/cel overlay via scripts/build_rio_face_parts.mjs (sharp, local)",
+        "new_image_generation": false,
+        "references": [
+          "assets/characters/rio/v2.0/rio_character_sheet.png",
+          "rio-v2.0/poses/neutral-draft.png"
+        ]
+      },
+      "path": "parts/rio-v2-face-eyes-closed/6836a99b6f8be859.png",
+      "sha256": "6836a99b6f8be859ee9f871835de910e3219fc853875cb32c82451e61817d8f1"
+    },
+    {
+      "id": "rio-v2-face-eyes-half",
+      "kind": "part",
+      "style_id": "cinematic-comic-2.5d",
+      "character_id": "rio",
+      "character_version": "2.0",
+      "variants": {
+        "feature": "eyes",
+        "state": "half",
+        "registered_to": "rio-v2-neutral-draft"
+      },
+      "tags": [
+        "rio",
+        "face",
+        "eyes",
+        "half"
+      ],
+      "review": "REVIEW_REQUIRED",
+      "provenance": {
+        "method": "procedural SVG ink/cel overlay via scripts/build_rio_face_parts.mjs (sharp, local)",
+        "new_image_generation": false,
+        "references": [
+          "assets/characters/rio/v2.0/rio_character_sheet.png",
+          "rio-v2.0/poses/neutral-draft.png"
+        ]
+      },
+      "path": "parts/rio-v2-face-eyes-half/7cc0b3ba8c5b445c.png",
+      "sha256": "7cc0b3ba8c5b445c5346f10974d0f268d2af622be86df3d49b19625af9ce9753"
+    },
+    {
+      "id": "rio-v2-face-mouth-open-small",
+      "kind": "part",
+      "style_id": "cinematic-comic-2.5d",
+      "character_id": "rio",
+      "character_version": "2.0",
+      "variants": {
+        "feature": "mouth",
+        "state": "open_small",
+        "registered_to": "rio-v2-neutral-draft"
+      },
+      "tags": [
+        "rio",
+        "face",
+        "mouth",
+        "open_small"
+      ],
+      "review": "REVIEW_REQUIRED",
+      "provenance": {
+        "method": "procedural SVG ink/cel overlay via scripts/build_rio_face_parts.mjs (sharp, local)",
+        "new_image_generation": false,
+        "references": [
+          "assets/characters/rio/v2.0/rio_character_sheet.png",
+          "rio-v2.0/poses/neutral-draft.png"
+        ]
+      },
+      "path": "parts/rio-v2-face-mouth-open-small/d75f38e3339e4da8.png",
+      "sha256": "d75f38e3339e4da8f38267a4fa71e3c87304f8a94d69b499d8e6010ea2fbe060"
+    },
+    {
+      "id": "rio-v2-face-mouth-open-wide",
+      "kind": "part",
+      "style_id": "cinematic-comic-2.5d",
+      "character_id": "rio",
+      "character_version": "2.0",
+      "variants": {
+        "feature": "mouth",
+        "state": "open_wide",
+        "registered_to": "rio-v2-neutral-draft"
+      },
+      "tags": [
+        "rio",
+        "face",
+        "mouth",
+        "open_wide"
+      ],
+      "review": "REVIEW_REQUIRED",
+      "provenance": {
+        "method": "procedural SVG ink/cel overlay via scripts/build_rio_face_parts.mjs (sharp, local)",
+        "new_image_generation": false,
+        "references": [
+          "assets/characters/rio/v2.0/rio_character_sheet.png",
+          "rio-v2.0/poses/neutral-draft.png"
+        ]
+      },
+      "path": "parts/rio-v2-face-mouth-open-wide/f87fde415edbf5dd.png",
+      "sha256": "f87fde415edbf5dd62c6d6ad71fd48a4fcbc4a1d08147d8f08ed0578c8b615ad"
+    },
+    {
+      "id": "rio-v2-face-mouth-round",
+      "kind": "part",
+      "style_id": "cinematic-comic-2.5d",
+      "character_id": "rio",
+      "character_version": "2.0",
+      "variants": {
+        "feature": "mouth",
+        "state": "round",
+        "registered_to": "rio-v2-neutral-draft"
+      },
+      "tags": [
+        "rio",
+        "face",
+        "mouth",
+        "round"
+      ],
+      "review": "REVIEW_REQUIRED",
+      "provenance": {
+        "method": "procedural SVG ink/cel overlay via scripts/build_rio_face_parts.mjs (sharp, local)",
+        "new_image_generation": false,
+        "references": [
+          "assets/characters/rio/v2.0/rio_character_sheet.png",
+          "rio-v2.0/poses/neutral-draft.png"
+        ]
+      },
+      "path": "parts/rio-v2-face-mouth-round/f28a398391f4d8aa.png",
+      "sha256": "f28a398391f4d8aa67c7534f6d9550903e7bb317e43da49507a65779fe584aaf"
+    },
+    {
+      "id": "rio-v2-face-mouth-smile",
+      "kind": "part",
+      "style_id": "cinematic-comic-2.5d",
+      "character_id": "rio",
+      "character_version": "2.0",
+      "variants": {
+        "feature": "mouth",
+        "state": "smile",
+        "registered_to": "rio-v2-neutral-draft"
+      },
+      "tags": [
+        "rio",
+        "face",
+        "mouth",
+        "smile"
+      ],
+      "review": "REVIEW_REQUIRED",
+      "provenance": {
+        "method": "procedural SVG ink/cel overlay via scripts/build_rio_face_parts.mjs (sharp, local)",
+        "new_image_generation": false,
+        "references": [
+          "assets/characters/rio/v2.0/rio_character_sheet.png",
+          "rio-v2.0/poses/neutral-draft.png"
+        ]
+      },
+      "path": "parts/rio-v2-face-mouth-smile/487c64aa8ae3c045.png",
+      "sha256": "487c64aa8ae3c045a8c9c6c907e8fed4ed8044a7caa4b9e4142113f76265ac29"
+    },
+    {
+      "id": "rio-v2-face-none",
+      "kind": "part",
+      "style_id": "cinematic-comic-2.5d",
+      "character_id": "rio",
+      "character_version": "2.0",
+      "variants": {
+        "feature": "face",
+        "state": "none",
+        "registered_to": "rio-v2-neutral-draft"
+      },
+      "tags": [
+        "rio",
+        "face",
+        "none"
+      ],
+      "review": "REVIEW_REQUIRED",
+      "provenance": {
+        "method": "empty transparent overlay base (no art)",
+        "new_image_generation": false
+      },
+      "path": "parts/rio-v2-face-none/d5efcb10b52e55a3.png",
+      "sha256": "d5efcb10b52e55a390e591a9ffa9fbd8ee9dc9ad7e5028fc8a97ac49454cfefe"
+    },
+    {
+      "id": "alpine-mountains-day-ink",
+      "kind": "environment",
+      "style_id": "cinematic-comic-2.5d",
+      "variants": {
+        "place": "alpine mountains",
+        "time": "day",
+        "weather": "clear"
+      },
+      "tags": [
+        "alpine-mountains-day-ink"
+      ],
+      "review": "REVIEW_REQUIRED",
+      "provenance": {
+        "method": "locally authored SVG ink outlines and cel-shaded shapes",
+        "image_api_calls": 0
+      },
+      "path": "environments/alpine-mountains-day-ink/58456f1d7f7ae16a.svg",
+      "sha256": "58456f1d7f7ae16a61ce1ae1702954b6f8fc9dd44972d513cd10fabc40fea5cf"
+    },
+    {
+      "id": "passenger-plane-side-ink",
+      "kind": "prop",
+      "style_id": "cinematic-comic-2.5d",
+      "variants": {
+        "view": "side",
+        "direction": "right"
+      },
+      "tags": [
+        "passenger-plane-side-ink"
+      ],
+      "review": "REVIEW_REQUIRED",
+      "provenance": {
+        "method": "locally authored SVG ink outlines and cel-shaded shapes",
+        "image_api_calls": 0
+      },
+      "path": "props/passenger-plane-side-ink/974898127b483041.svg",
+      "sha256": "974898127b483041eb9656f117280a3df3ba97156f52e03676f86ce32d4ed685"
+    },
+    {
+      "style_id": "cinematic-comic-2.5d",
+      "character_id": "rio",
+      "character_version": "2.0",
+      "tags": [
+        "push-up",
+        "exercise",
+        "rio-v2.0"
+      ],
+      "review": "REVIEW_REQUIRED",
+      "id": "rio-v2-pushup-key-poses",
+      "kind": "pose",
+      "variants": {
+        "action": "push-up",
+        "angle": "side-three-quarter",
+        "layout": "two-stacked-poses"
+      },
+      "provenance": {
+        "tool": "built-in ImageGen",
+        "prompt_summary": "Two aligned Rio V2.0 push-up key poses at high plank and low push-up, matched to the canonical master. Transparent sheet.",
+        "references": [
+          "assets/characters/rio/v2.0/rio_character_sheet.png"
+        ]
+      },
+      "path": "poses/rio-v2-pushup-key-poses/7da170122df5f310.png",
+      "sha256": "7da170122df5f3102f74ea1e59a8fcbe8d77f255b30cfb9bdefa1af5dea49457"
+    },
+    {
+      "style_id": "cinematic-comic-2.5d",
+      "character_id": "rio",
+      "character_version": "2.0",
+      "tags": [
+        "push-up",
+        "exercise",
+        "rio-v2.0"
+      ],
+      "review": "REVIEW_REQUIRED",
+      "id": "rio-v2-pushup-bedroom-dawn-5s",
+      "kind": "clip",
+      "variants": {
+        "action": "push-up",
+        "reps": 2,
+        "place": "bedroom",
+        "time": "dawn",
+        "duration": 5
+      },
+      "provenance": {
+        "tool": "HyperFrames 0.10.41",
+        "dependencies": [
+          "rio-v2-pushup-key-poses",
+          "bedroom-dawn"
+        ],
+        "review_summary": "Rendered hands and shoes hold floor contact over two complete repetitions. Silent 1080×1920 CFR30."
+      },
+      "path": "clips/rio-v2-pushup-bedroom-dawn-5s/ef24a318a742282b.mp4",
+      "sha256": "ef24a318a742282b07d9934acd67e506153ff336f5805894613cf3e43bffb178"
     }
   ],
   "known_missing": [
-    "separate eye/eyebrow/mouth sprites",
-    "elbow/wrist/finger articulation",
-    "natural gait; no such motion is claimed by these cutouts"
+    "eyebrow sprites (brows sit under hair)",
+    "eye gaze/pupil movement",
+    "finger articulation",
+    "natural gait (legs are one static part)"
   ],
   "image_generation_calls": 11,
   "cost_usd": "not exposed by tool",
@@ -572,5 +867,21 @@
       "kind": "static pose, not rig"
     }
   },
-  "lookup_policy": "Search exact style/character version/variants before generation; inspect REVIEW_REQUIRED candidates before making duplicates. APPROVED needs actual visual evidence."
+  "lookup_policy": "Search exact style/character version/variants before generation; inspect REVIEW_REQUIRED candidates before making duplicates. APPROVED needs actual visual evidence.",
+  "rigs": [
+    {
+      "id": "rio-v2-rig",
+      "character_id": "rio",
+      "character_version": "2.0",
+      "style_id": "cinematic-comic-2.5d",
+      "descriptor": "rio-v2.0/character.json",
+      "spec": "rio-v2.0/rig/rio.rig.json",
+      "model": "rio-v2.0/rig/build/skeleton.model.json",
+      "review": "REVIEW_REQUIRED",
+      "provenance": {
+        "method": "parts cut locally from poses/neutral-draft.png and parts/body.png by scripts/build_rio_rig_parts.mjs; specs by scripts/build_rio_rig.mjs",
+        "new_image_generation": false
+      }
+    }
+  ]
 }

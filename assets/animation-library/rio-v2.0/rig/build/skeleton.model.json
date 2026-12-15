@@ -1,0 +1,3076 @@
+{
+  "spec": "rigc-compiled/3",
+  "referenceScale": 100,
+  "stage": {
+    "x": -512,
+    "y": 0,
+    "width": 1024,
+    "height": 1536
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "hip",
+      "parent": "root",
+      "x": 0,
+      "y": 656
+    },
+    {
+      "name": "torso",
+      "parent": "hip",
+      "x": 0,
+      "y": 20
+    },
+    {
+      "name": "head",
+      "parent": "torso",
+      "x": 3,
+      "y": 440
+    },
+    {
+      "name": "arm_l_upper",
+      "parent": "torso",
+      "x": -142,
+      "y": 355
+    },
+    {
+      "name": "arm_l_fore",
+      "parent": "arm_l_upper",
+      "x": -70,
+      "y": -155
+    },
+    {
+      "name": "arm_l_hand",
+      "parent": "arm_l_fore",
+      "x": -104,
+      "y": -132
+    },
+    {
+      "name": "arm_r_upper",
+      "parent": "torso",
+      "x": 143,
+      "y": 345
+    },
+    {
+      "name": "arm_r_fore",
+      "parent": "arm_r_upper",
+      "x": 65,
+      "y": -140
+    },
+    {
+      "name": "arm_r_hand",
+      "parent": "arm_r_fore",
+      "x": 92,
+      "y": -145
+    }
+  ],
+  "slots": [
+    {
+      "name": "pants",
+      "bone": "hip",
+      "setup": "pants"
+    },
+    {
+      "name": "torso",
+      "bone": "torso",
+      "setup": "torso"
+    },
+    {
+      "name": "arm_l_upper",
+      "bone": "arm_l_upper",
+      "setup": "arm_l_upper"
+    },
+    {
+      "name": "arm_l_fore",
+      "bone": "arm_l_fore",
+      "setup": "arm_l_fore"
+    },
+    {
+      "name": "arm_l_hand",
+      "bone": "arm_l_hand",
+      "setup": "arm_l_hand"
+    },
+    {
+      "name": "arm_r_upper",
+      "bone": "arm_r_upper",
+      "setup": "arm_r_upper"
+    },
+    {
+      "name": "arm_r_fore",
+      "bone": "arm_r_fore",
+      "setup": "arm_r_fore"
+    },
+    {
+      "name": "arm_r_hand",
+      "bone": "arm_r_hand",
+      "setup": "arm_r_hand"
+    },
+    {
+      "name": "head",
+      "bone": "head",
+      "setup": "head"
+    },
+    {
+      "name": "eyes",
+      "bone": "head",
+      "setup": null
+    },
+    {
+      "name": "mouth",
+      "bone": "head",
+      "setup": null
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "bones": [],
+      "constraints": {
+        "ik": [],
+        "transform": [],
+        "path": [],
+        "physics": [],
+        "slider": []
+      },
+      "attachments": {
+        "pants": {
+          "pants": {
+            "kind": "region",
+            "x": 0,
+            "y": -302.5,
+            "width": 590,
+            "height": 675,
+            "atlas": {
+              "width": 590,
+              "height": 675,
+              "offsetX": 0,
+              "offsetY": 0,
+              "originalWidth": 590,
+              "originalHeight": 675
+            }
+          }
+        },
+        "torso": {
+          "torso": {
+            "kind": "region",
+            "x": -23.5,
+            "y": 234,
+            "width": 423,
+            "height": 492,
+            "atlas": {
+              "width": 423,
+              "height": 492,
+              "offsetX": 0,
+              "offsetY": 0,
+              "originalWidth": 423,
+              "originalHeight": 492
+            }
+          }
+        },
+        "arm_l_upper": {
+          "arm_l_upper": {
+            "kind": "region",
+            "x": -22,
+            "y": -91.5,
+            "width": 220,
+            "height": 239,
+            "atlas": {
+              "width": 220,
+              "height": 239,
+              "offsetX": 0,
+              "offsetY": 0,
+              "originalWidth": 220,
+              "originalHeight": 239
+            }
+          }
+        },
+        "arm_l_fore": {
+          "arm_l_fore": {
+            "kind": "region",
+            "x": -48.5,
+            "y": -55.5,
+            "width": 233,
+            "height": 223,
+            "atlas": {
+              "width": 233,
+              "height": 223,
+              "offsetX": 0,
+              "offsetY": 0,
+              "originalWidth": 233,
+              "originalHeight": 223
+            }
+          }
+        },
+        "arm_l_hand": {
+          "arm_l_hand": {
+            "kind": "region",
+            "x": -45.5,
+            "y": -50.5,
+            "width": 179,
+            "height": 191,
+            "atlas": {
+              "width": 179,
+              "height": 191,
+              "offsetX": 0,
+              "offsetY": 0,
+              "originalWidth": 179,
+              "originalHeight": 191
+            }
+          }
+        },
+        "arm_r_upper": {
+          "arm_r_upper": {
+            "kind": "region",
+            "x": 41.5,
+            "y": -106,
+            "width": 105,
+            "height": 160,
+            "atlas": {
+              "width": 105,
+              "height": 160,
+              "offsetX": 0,
+              "offsetY": 0,
+              "originalWidth": 105,
+              "originalHeight": 160
+            }
+          }
+        },
+        "arm_r_fore": {
+          "arm_r_fore": {
+            "kind": "region",
+            "x": 68,
+            "y": -78.5,
+            "width": 248,
+            "height": 189,
+            "atlas": {
+              "width": 248,
+              "height": 189,
+              "offsetX": 0,
+              "offsetY": 0,
+              "originalWidth": 248,
+              "originalHeight": 189
+            }
+          }
+        },
+        "arm_r_hand": {
+          "arm_r_hand": {
+            "kind": "region",
+            "x": 48,
+            "y": -36.5,
+            "width": 182,
+            "height": 173,
+            "atlas": {
+              "width": 182,
+              "height": 173,
+              "offsetX": 0,
+              "offsetY": 0,
+              "originalWidth": 182,
+              "originalHeight": 173
+            }
+          }
+        },
+        "head": {
+          "head": {
+            "kind": "region",
+            "x": -33.5,
+            "y": 190.5,
+            "width": 491,
+            "height": 397,
+            "atlas": {
+              "width": 491,
+              "height": 397,
+              "offsetX": 0,
+              "offsetY": 0,
+              "originalWidth": 491,
+              "originalHeight": 397
+            }
+          }
+        },
+        "eyes": {
+          "eyes_closed": {
+            "kind": "region",
+            "x": 42,
+            "y": 170.5,
+            "width": 148,
+            "height": 107,
+            "atlas": {
+              "width": 148,
+              "height": 107,
+              "offsetX": 0,
+              "offsetY": 0,
+              "originalWidth": 148,
+              "originalHeight": 107
+            }
+          },
+          "eyes_half": {
+            "kind": "region",
+            "x": 42,
+            "y": 194.5,
+            "width": 140,
+            "height": 47,
+            "atlas": {
+              "width": 140,
+              "height": 47,
+              "offsetX": 0,
+              "offsetY": 0,
+              "originalWidth": 140,
+              "originalHeight": 47
+            }
+          }
+        },
+        "mouth": {
+          "mouth_open_small": {
+            "kind": "region",
+            "x": 75,
+            "y": 87,
+            "width": 58,
+            "height": 26,
+            "atlas": {
+              "width": 58,
+              "height": 26,
+              "offsetX": 0,
+              "offsetY": 0,
+              "originalWidth": 58,
+              "originalHeight": 26
+            }
+          },
+          "mouth_open_wide": {
+            "kind": "region",
+            "x": 75,
+            "y": 81.5,
+            "width": 58,
+            "height": 37,
+            "atlas": {
+              "width": 58,
+              "height": 37,
+              "offsetX": 0,
+              "offsetY": 0,
+              "originalWidth": 58,
+              "originalHeight": 37
+            }
+          },
+          "mouth_round": {
+            "kind": "region",
+            "x": 75,
+            "y": 83.5,
+            "width": 58,
+            "height": 33,
+            "atlas": {
+              "width": 58,
+              "height": 33,
+              "offsetX": 0,
+              "offsetY": 0,
+              "originalWidth": 58,
+              "originalHeight": 33
+            }
+          },
+          "mouth_smile": {
+            "kind": "region",
+            "x": 75,
+            "y": 88,
+            "width": 58,
+            "height": 24,
+            "atlas": {
+              "width": 58,
+              "height": 24,
+              "offsetX": 0,
+              "offsetY": 0,
+              "originalWidth": 58,
+              "originalHeight": 24
+            }
+          }
+        }
+      }
+    }
+  ],
+  "constraints": [],
+  "events": [],
+  "animations": [
+    {
+      "name": "idle",
+      "duration": 3,
+      "bones": [
+        {
+          "name": "torso",
+          "timelines": [
+            {
+              "name": "translate",
+              "keys": [
+                {
+                  "time": 0,
+                  "x": 0,
+                  "y": 0,
+                  "curve": [
+                    0.375,
+                    0,
+                    1.125,
+                    0,
+                    0.375,
+                    0,
+                    1.125,
+                    4
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "x": 0,
+                  "y": 4,
+                  "curve": [
+                    1.875,
+                    0,
+                    2.625,
+                    0,
+                    1.875,
+                    4,
+                    2.625,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "x": 0,
+                  "y": 0
+                }
+              ]
+            },
+            {
+              "name": "rotate",
+              "keys": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "curve": [
+                    0.375,
+                    0,
+                    1.125,
+                    1
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": 1,
+                  "curve": [
+                    1.875,
+                    1,
+                    2.625,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "timelines": [
+            {
+              "name": "rotate",
+              "keys": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "curve": [
+                    0.225,
+                    0,
+                    0.675,
+                    -1.2
+                  ]
+                },
+                {
+                  "time": 0.9,
+                  "value": -1.2,
+                  "curve": [
+                    1.2,
+                    -1.2,
+                    1.8,
+                    1.2
+                  ]
+                },
+                {
+                  "time": 2.1,
+                  "value": 1.2,
+                  "curve": [
+                    2.325,
+                    1.2,
+                    2.775,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "name": "eyes",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": null
+                },
+                {
+                  "time": 1.9,
+                  "name": "eyes_closed"
+                },
+                {
+                  "time": 2.04,
+                  "name": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "constraints": {
+        "ik": [],
+        "transform": [],
+        "path": [],
+        "physics": [],
+        "slider": []
+      },
+      "attachments": [],
+      "drawOrder": [],
+      "events": []
+    },
+    {
+      "name": "talk",
+      "duration": 2,
+      "bones": [
+        {
+          "name": "torso",
+          "timelines": [
+            {
+              "name": "translate",
+              "keys": [
+                {
+                  "time": 0,
+                  "x": 0,
+                  "y": 0,
+                  "curve": [
+                    0.125,
+                    0,
+                    0.375,
+                    0,
+                    0.125,
+                    0,
+                    0.375,
+                    3
+                  ]
+                },
+                {
+                  "time": 0.5,
+                  "x": 0,
+                  "y": 3,
+                  "curve": [
+                    0.625,
+                    0,
+                    0.875,
+                    0,
+                    0.625,
+                    3,
+                    0.875,
+                    0
+                  ]
+                },
+                {
+                  "time": 1,
+                  "x": 0,
+                  "y": 0,
+                  "curve": [
+                    1.125,
+                    0,
+                    1.375,
+                    0,
+                    1.125,
+                    0,
+                    1.375,
+                    3
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "x": 0,
+                  "y": 3,
+                  "curve": [
+                    1.625,
+                    0,
+                    1.875,
+                    0,
+                    1.625,
+                    3,
+                    1.875,
+                    0
+                  ]
+                },
+                {
+                  "time": 2,
+                  "x": 0,
+                  "y": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "timelines": [
+            {
+              "name": "rotate",
+              "keys": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "curve": [
+                    0.1,
+                    0,
+                    0.3,
+                    -2
+                  ]
+                },
+                {
+                  "time": 0.4,
+                  "value": -2,
+                  "curve": [
+                    0.55,
+                    -2,
+                    0.85,
+                    1
+                  ]
+                },
+                {
+                  "time": 1,
+                  "value": 1,
+                  "curve": [
+                    1.125,
+                    1,
+                    1.375,
+                    -1.6
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": -1.6,
+                  "curve": [
+                    1.625,
+                    -1.6,
+                    1.875,
+                    0
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "name": "mouth",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": null
+                },
+                {
+                  "time": 0.12,
+                  "name": "mouth_open_small"
+                },
+                {
+                  "time": 0.3,
+                  "name": "mouth_open_wide"
+                },
+                {
+                  "time": 0.5,
+                  "name": "mouth_open_small"
+                },
+                {
+                  "time": 0.7,
+                  "name": "mouth_round"
+                },
+                {
+                  "time": 0.9,
+                  "name": "mouth_open_small"
+                },
+                {
+                  "time": 1.1,
+                  "name": "mouth_open_wide"
+                },
+                {
+                  "time": 1.3,
+                  "name": "mouth_open_small"
+                },
+                {
+                  "time": 1.5,
+                  "name": "mouth_smile"
+                },
+                {
+                  "time": 1.8,
+                  "name": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "eyes",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": null
+                },
+                {
+                  "time": 1.2,
+                  "name": "eyes_closed"
+                },
+                {
+                  "time": 1.32,
+                  "name": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "constraints": {
+        "ik": [],
+        "transform": [],
+        "path": [],
+        "physics": [],
+        "slider": []
+      },
+      "attachments": [],
+      "drawOrder": [],
+      "events": []
+    },
+    {
+      "name": "idle__closed",
+      "duration": 3,
+      "bones": [
+        {
+          "name": "torso",
+          "timelines": [
+            {
+              "name": "translate",
+              "keys": [
+                {
+                  "time": 0,
+                  "x": 0,
+                  "y": 0,
+                  "curve": [
+                    0.375,
+                    0,
+                    1.125,
+                    0,
+                    0.375,
+                    0,
+                    1.125,
+                    4
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "x": 0,
+                  "y": 4,
+                  "curve": [
+                    1.875,
+                    0,
+                    2.625,
+                    0,
+                    1.875,
+                    4,
+                    2.625,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "x": 0,
+                  "y": 0
+                }
+              ]
+            },
+            {
+              "name": "rotate",
+              "keys": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "curve": [
+                    0.375,
+                    0,
+                    1.125,
+                    1
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": 1,
+                  "curve": [
+                    1.875,
+                    1,
+                    2.625,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "timelines": [
+            {
+              "name": "rotate",
+              "keys": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "curve": [
+                    0.225,
+                    0,
+                    0.675,
+                    -1.2
+                  ]
+                },
+                {
+                  "time": 0.9,
+                  "value": -1.2,
+                  "curve": [
+                    1.2,
+                    -1.2,
+                    1.8,
+                    1.2
+                  ]
+                },
+                {
+                  "time": 2.1,
+                  "value": 1.2,
+                  "curve": [
+                    2.325,
+                    1.2,
+                    2.775,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "name": "eyes",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": null
+                },
+                {
+                  "time": 1.9,
+                  "name": "eyes_closed"
+                },
+                {
+                  "time": 2.04,
+                  "name": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "mouth",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "constraints": {
+        "ik": [],
+        "transform": [],
+        "path": [],
+        "physics": [],
+        "slider": []
+      },
+      "attachments": [],
+      "drawOrder": [],
+      "events": []
+    },
+    {
+      "name": "idle__small",
+      "duration": 3,
+      "bones": [
+        {
+          "name": "torso",
+          "timelines": [
+            {
+              "name": "translate",
+              "keys": [
+                {
+                  "time": 0,
+                  "x": 0,
+                  "y": 0,
+                  "curve": [
+                    0.375,
+                    0,
+                    1.125,
+                    0,
+                    0.375,
+                    0,
+                    1.125,
+                    4
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "x": 0,
+                  "y": 4,
+                  "curve": [
+                    1.875,
+                    0,
+                    2.625,
+                    0,
+                    1.875,
+                    4,
+                    2.625,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "x": 0,
+                  "y": 0
+                }
+              ]
+            },
+            {
+              "name": "rotate",
+              "keys": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "curve": [
+                    0.375,
+                    0,
+                    1.125,
+                    1
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": 1,
+                  "curve": [
+                    1.875,
+                    1,
+                    2.625,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "timelines": [
+            {
+              "name": "rotate",
+              "keys": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "curve": [
+                    0.225,
+                    0,
+                    0.675,
+                    -1.2
+                  ]
+                },
+                {
+                  "time": 0.9,
+                  "value": -1.2,
+                  "curve": [
+                    1.2,
+                    -1.2,
+                    1.8,
+                    1.2
+                  ]
+                },
+                {
+                  "time": 2.1,
+                  "value": 1.2,
+                  "curve": [
+                    2.325,
+                    1.2,
+                    2.775,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "name": "eyes",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": null
+                },
+                {
+                  "time": 1.9,
+                  "name": "eyes_closed"
+                },
+                {
+                  "time": 2.04,
+                  "name": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "mouth",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": "mouth_open_small"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "constraints": {
+        "ik": [],
+        "transform": [],
+        "path": [],
+        "physics": [],
+        "slider": []
+      },
+      "attachments": [],
+      "drawOrder": [],
+      "events": []
+    },
+    {
+      "name": "idle__wide",
+      "duration": 3,
+      "bones": [
+        {
+          "name": "torso",
+          "timelines": [
+            {
+              "name": "translate",
+              "keys": [
+                {
+                  "time": 0,
+                  "x": 0,
+                  "y": 0,
+                  "curve": [
+                    0.375,
+                    0,
+                    1.125,
+                    0,
+                    0.375,
+                    0,
+                    1.125,
+                    4
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "x": 0,
+                  "y": 4,
+                  "curve": [
+                    1.875,
+                    0,
+                    2.625,
+                    0,
+                    1.875,
+                    4,
+                    2.625,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "x": 0,
+                  "y": 0
+                }
+              ]
+            },
+            {
+              "name": "rotate",
+              "keys": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "curve": [
+                    0.375,
+                    0,
+                    1.125,
+                    1
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": 1,
+                  "curve": [
+                    1.875,
+                    1,
+                    2.625,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "timelines": [
+            {
+              "name": "rotate",
+              "keys": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "curve": [
+                    0.225,
+                    0,
+                    0.675,
+                    -1.2
+                  ]
+                },
+                {
+                  "time": 0.9,
+                  "value": -1.2,
+                  "curve": [
+                    1.2,
+                    -1.2,
+                    1.8,
+                    1.2
+                  ]
+                },
+                {
+                  "time": 2.1,
+                  "value": 1.2,
+                  "curve": [
+                    2.325,
+                    1.2,
+                    2.775,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "name": "eyes",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": null
+                },
+                {
+                  "time": 1.9,
+                  "name": "eyes_closed"
+                },
+                {
+                  "time": 2.04,
+                  "name": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "mouth",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": "mouth_open_wide"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "constraints": {
+        "ik": [],
+        "transform": [],
+        "path": [],
+        "physics": [],
+        "slider": []
+      },
+      "attachments": [],
+      "drawOrder": [],
+      "events": []
+    },
+    {
+      "name": "idle__round",
+      "duration": 3,
+      "bones": [
+        {
+          "name": "torso",
+          "timelines": [
+            {
+              "name": "translate",
+              "keys": [
+                {
+                  "time": 0,
+                  "x": 0,
+                  "y": 0,
+                  "curve": [
+                    0.375,
+                    0,
+                    1.125,
+                    0,
+                    0.375,
+                    0,
+                    1.125,
+                    4
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "x": 0,
+                  "y": 4,
+                  "curve": [
+                    1.875,
+                    0,
+                    2.625,
+                    0,
+                    1.875,
+                    4,
+                    2.625,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "x": 0,
+                  "y": 0
+                }
+              ]
+            },
+            {
+              "name": "rotate",
+              "keys": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "curve": [
+                    0.375,
+                    0,
+                    1.125,
+                    1
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": 1,
+                  "curve": [
+                    1.875,
+                    1,
+                    2.625,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "timelines": [
+            {
+              "name": "rotate",
+              "keys": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "curve": [
+                    0.225,
+                    0,
+                    0.675,
+                    -1.2
+                  ]
+                },
+                {
+                  "time": 0.9,
+                  "value": -1.2,
+                  "curve": [
+                    1.2,
+                    -1.2,
+                    1.8,
+                    1.2
+                  ]
+                },
+                {
+                  "time": 2.1,
+                  "value": 1.2,
+                  "curve": [
+                    2.325,
+                    1.2,
+                    2.775,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "name": "eyes",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": null
+                },
+                {
+                  "time": 1.9,
+                  "name": "eyes_closed"
+                },
+                {
+                  "time": 2.04,
+                  "name": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "mouth",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": "mouth_round"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "constraints": {
+        "ik": [],
+        "transform": [],
+        "path": [],
+        "physics": [],
+        "slider": []
+      },
+      "attachments": [],
+      "drawOrder": [],
+      "events": []
+    },
+    {
+      "name": "idle__smile",
+      "duration": 3,
+      "bones": [
+        {
+          "name": "torso",
+          "timelines": [
+            {
+              "name": "translate",
+              "keys": [
+                {
+                  "time": 0,
+                  "x": 0,
+                  "y": 0,
+                  "curve": [
+                    0.375,
+                    0,
+                    1.125,
+                    0,
+                    0.375,
+                    0,
+                    1.125,
+                    4
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "x": 0,
+                  "y": 4,
+                  "curve": [
+                    1.875,
+                    0,
+                    2.625,
+                    0,
+                    1.875,
+                    4,
+                    2.625,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "x": 0,
+                  "y": 0
+                }
+              ]
+            },
+            {
+              "name": "rotate",
+              "keys": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "curve": [
+                    0.375,
+                    0,
+                    1.125,
+                    1
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": 1,
+                  "curve": [
+                    1.875,
+                    1,
+                    2.625,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "timelines": [
+            {
+              "name": "rotate",
+              "keys": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "curve": [
+                    0.225,
+                    0,
+                    0.675,
+                    -1.2
+                  ]
+                },
+                {
+                  "time": 0.9,
+                  "value": -1.2,
+                  "curve": [
+                    1.2,
+                    -1.2,
+                    1.8,
+                    1.2
+                  ]
+                },
+                {
+                  "time": 2.1,
+                  "value": 1.2,
+                  "curve": [
+                    2.325,
+                    1.2,
+                    2.775,
+                    0
+                  ]
+                },
+                {
+                  "time": 3,
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "name": "eyes",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": null
+                },
+                {
+                  "time": 1.9,
+                  "name": "eyes_closed"
+                },
+                {
+                  "time": 2.04,
+                  "name": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "mouth",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": "mouth_smile"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "constraints": {
+        "ik": [],
+        "transform": [],
+        "path": [],
+        "physics": [],
+        "slider": []
+      },
+      "attachments": [],
+      "drawOrder": [],
+      "events": []
+    },
+    {
+      "name": "talk__closed",
+      "duration": 2,
+      "bones": [
+        {
+          "name": "torso",
+          "timelines": [
+            {
+              "name": "translate",
+              "keys": [
+                {
+                  "time": 0,
+                  "x": 0,
+                  "y": 0,
+                  "curve": [
+                    0.125,
+                    0,
+                    0.375,
+                    0,
+                    0.125,
+                    0,
+                    0.375,
+                    3
+                  ]
+                },
+                {
+                  "time": 0.5,
+                  "x": 0,
+                  "y": 3,
+                  "curve": [
+                    0.625,
+                    0,
+                    0.875,
+                    0,
+                    0.625,
+                    3,
+                    0.875,
+                    0
+                  ]
+                },
+                {
+                  "time": 1,
+                  "x": 0,
+                  "y": 0,
+                  "curve": [
+                    1.125,
+                    0,
+                    1.375,
+                    0,
+                    1.125,
+                    0,
+                    1.375,
+                    3
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "x": 0,
+                  "y": 3,
+                  "curve": [
+                    1.625,
+                    0,
+                    1.875,
+                    0,
+                    1.625,
+                    3,
+                    1.875,
+                    0
+                  ]
+                },
+                {
+                  "time": 2,
+                  "x": 0,
+                  "y": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "timelines": [
+            {
+              "name": "rotate",
+              "keys": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "curve": [
+                    0.1,
+                    0,
+                    0.3,
+                    -2
+                  ]
+                },
+                {
+                  "time": 0.4,
+                  "value": -2,
+                  "curve": [
+                    0.55,
+                    -2,
+                    0.85,
+                    1
+                  ]
+                },
+                {
+                  "time": 1,
+                  "value": 1,
+                  "curve": [
+                    1.125,
+                    1,
+                    1.375,
+                    -1.6
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": -1.6,
+                  "curve": [
+                    1.625,
+                    -1.6,
+                    1.875,
+                    0
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "name": "eyes",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": null
+                },
+                {
+                  "time": 1.2,
+                  "name": "eyes_closed"
+                },
+                {
+                  "time": 1.32,
+                  "name": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "mouth",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "constraints": {
+        "ik": [],
+        "transform": [],
+        "path": [],
+        "physics": [],
+        "slider": []
+      },
+      "attachments": [],
+      "drawOrder": [],
+      "events": []
+    },
+    {
+      "name": "talk__small",
+      "duration": 2,
+      "bones": [
+        {
+          "name": "torso",
+          "timelines": [
+            {
+              "name": "translate",
+              "keys": [
+                {
+                  "time": 0,
+                  "x": 0,
+                  "y": 0,
+                  "curve": [
+                    0.125,
+                    0,
+                    0.375,
+                    0,
+                    0.125,
+                    0,
+                    0.375,
+                    3
+                  ]
+                },
+                {
+                  "time": 0.5,
+                  "x": 0,
+                  "y": 3,
+                  "curve": [
+                    0.625,
+                    0,
+                    0.875,
+                    0,
+                    0.625,
+                    3,
+                    0.875,
+                    0
+                  ]
+                },
+                {
+                  "time": 1,
+                  "x": 0,
+                  "y": 0,
+                  "curve": [
+                    1.125,
+                    0,
+                    1.375,
+                    0,
+                    1.125,
+                    0,
+                    1.375,
+                    3
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "x": 0,
+                  "y": 3,
+                  "curve": [
+                    1.625,
+                    0,
+                    1.875,
+                    0,
+                    1.625,
+                    3,
+                    1.875,
+                    0
+                  ]
+                },
+                {
+                  "time": 2,
+                  "x": 0,
+                  "y": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "timelines": [
+            {
+              "name": "rotate",
+              "keys": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "curve": [
+                    0.1,
+                    0,
+                    0.3,
+                    -2
+                  ]
+                },
+                {
+                  "time": 0.4,
+                  "value": -2,
+                  "curve": [
+                    0.55,
+                    -2,
+                    0.85,
+                    1
+                  ]
+                },
+                {
+                  "time": 1,
+                  "value": 1,
+                  "curve": [
+                    1.125,
+                    1,
+                    1.375,
+                    -1.6
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": -1.6,
+                  "curve": [
+                    1.625,
+                    -1.6,
+                    1.875,
+                    0
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "name": "eyes",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": null
+                },
+                {
+                  "time": 1.2,
+                  "name": "eyes_closed"
+                },
+                {
+                  "time": 1.32,
+                  "name": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "mouth",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": "mouth_open_small"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "constraints": {
+        "ik": [],
+        "transform": [],
+        "path": [],
+        "physics": [],
+        "slider": []
+      },
+      "attachments": [],
+      "drawOrder": [],
+      "events": []
+    },
+    {
+      "name": "talk__wide",
+      "duration": 2,
+      "bones": [
+        {
+          "name": "torso",
+          "timelines": [
+            {
+              "name": "translate",
+              "keys": [
+                {
+                  "time": 0,
+                  "x": 0,
+                  "y": 0,
+                  "curve": [
+                    0.125,
+                    0,
+                    0.375,
+                    0,
+                    0.125,
+                    0,
+                    0.375,
+                    3
+                  ]
+                },
+                {
+                  "time": 0.5,
+                  "x": 0,
+                  "y": 3,
+                  "curve": [
+                    0.625,
+                    0,
+                    0.875,
+                    0,
+                    0.625,
+                    3,
+                    0.875,
+                    0
+                  ]
+                },
+                {
+                  "time": 1,
+                  "x": 0,
+                  "y": 0,
+                  "curve": [
+                    1.125,
+                    0,
+                    1.375,
+                    0,
+                    1.125,
+                    0,
+                    1.375,
+                    3
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "x": 0,
+                  "y": 3,
+                  "curve": [
+                    1.625,
+                    0,
+                    1.875,
+                    0,
+                    1.625,
+                    3,
+                    1.875,
+                    0
+                  ]
+                },
+                {
+                  "time": 2,
+                  "x": 0,
+                  "y": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "timelines": [
+            {
+              "name": "rotate",
+              "keys": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "curve": [
+                    0.1,
+                    0,
+                    0.3,
+                    -2
+                  ]
+                },
+                {
+                  "time": 0.4,
+                  "value": -2,
+                  "curve": [
+                    0.55,
+                    -2,
+                    0.85,
+                    1
+                  ]
+                },
+                {
+                  "time": 1,
+                  "value": 1,
+                  "curve": [
+                    1.125,
+                    1,
+                    1.375,
+                    -1.6
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": -1.6,
+                  "curve": [
+                    1.625,
+                    -1.6,
+                    1.875,
+                    0
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "name": "eyes",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": null
+                },
+                {
+                  "time": 1.2,
+                  "name": "eyes_closed"
+                },
+                {
+                  "time": 1.32,
+                  "name": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "mouth",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": "mouth_open_wide"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "constraints": {
+        "ik": [],
+        "transform": [],
+        "path": [],
+        "physics": [],
+        "slider": []
+      },
+      "attachments": [],
+      "drawOrder": [],
+      "events": []
+    },
+    {
+      "name": "talk__round",
+      "duration": 2,
+      "bones": [
+        {
+          "name": "torso",
+          "timelines": [
+            {
+              "name": "translate",
+              "keys": [
+                {
+                  "time": 0,
+                  "x": 0,
+                  "y": 0,
+                  "curve": [
+                    0.125,
+                    0,
+                    0.375,
+                    0,
+                    0.125,
+                    0,
+                    0.375,
+                    3
+                  ]
+                },
+                {
+                  "time": 0.5,
+                  "x": 0,
+                  "y": 3,
+                  "curve": [
+                    0.625,
+                    0,
+                    0.875,
+                    0,
+                    0.625,
+                    3,
+                    0.875,
+                    0
+                  ]
+                },
+                {
+                  "time": 1,
+                  "x": 0,
+                  "y": 0,
+                  "curve": [
+                    1.125,
+                    0,
+                    1.375,
+                    0,
+                    1.125,
+                    0,
+                    1.375,
+                    3
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "x": 0,
+                  "y": 3,
+                  "curve": [
+                    1.625,
+                    0,
+                    1.875,
+                    0,
+                    1.625,
+                    3,
+                    1.875,
+                    0
+                  ]
+                },
+                {
+                  "time": 2,
+                  "x": 0,
+                  "y": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "timelines": [
+            {
+              "name": "rotate",
+              "keys": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "curve": [
+                    0.1,
+                    0,
+                    0.3,
+                    -2
+                  ]
+                },
+                {
+                  "time": 0.4,
+                  "value": -2,
+                  "curve": [
+                    0.55,
+                    -2,
+                    0.85,
+                    1
+                  ]
+                },
+                {
+                  "time": 1,
+                  "value": 1,
+                  "curve": [
+                    1.125,
+                    1,
+                    1.375,
+                    -1.6
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": -1.6,
+                  "curve": [
+                    1.625,
+                    -1.6,
+                    1.875,
+                    0
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "name": "eyes",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": null
+                },
+                {
+                  "time": 1.2,
+                  "name": "eyes_closed"
+                },
+                {
+                  "time": 1.32,
+                  "name": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "mouth",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": "mouth_round"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "constraints": {
+        "ik": [],
+        "transform": [],
+        "path": [],
+        "physics": [],
+        "slider": []
+      },
+      "attachments": [],
+      "drawOrder": [],
+      "events": []
+    },
+    {
+      "name": "talk__smile",
+      "duration": 2,
+      "bones": [
+        {
+          "name": "torso",
+          "timelines": [
+            {
+              "name": "translate",
+              "keys": [
+                {
+                  "time": 0,
+                  "x": 0,
+                  "y": 0,
+                  "curve": [
+                    0.125,
+                    0,
+                    0.375,
+                    0,
+                    0.125,
+                    0,
+                    0.375,
+                    3
+                  ]
+                },
+                {
+                  "time": 0.5,
+                  "x": 0,
+                  "y": 3,
+                  "curve": [
+                    0.625,
+                    0,
+                    0.875,
+                    0,
+                    0.625,
+                    3,
+                    0.875,
+                    0
+                  ]
+                },
+                {
+                  "time": 1,
+                  "x": 0,
+                  "y": 0,
+                  "curve": [
+                    1.125,
+                    0,
+                    1.375,
+                    0,
+                    1.125,
+                    0,
+                    1.375,
+                    3
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "x": 0,
+                  "y": 3,
+                  "curve": [
+                    1.625,
+                    0,
+                    1.875,
+                    0,
+                    1.625,
+                    3,
+                    1.875,
+                    0
+                  ]
+                },
+                {
+                  "time": 2,
+                  "x": 0,
+                  "y": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "timelines": [
+            {
+              "name": "rotate",
+              "keys": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "curve": [
+                    0.1,
+                    0,
+                    0.3,
+                    -2
+                  ]
+                },
+                {
+                  "time": 0.4,
+                  "value": -2,
+                  "curve": [
+                    0.55,
+                    -2,
+                    0.85,
+                    1
+                  ]
+                },
+                {
+                  "time": 1,
+                  "value": 1,
+                  "curve": [
+                    1.125,
+                    1,
+                    1.375,
+                    -1.6
+                  ]
+                },
+                {
+                  "time": 1.5,
+                  "value": -1.6,
+                  "curve": [
+                    1.625,
+                    -1.6,
+                    1.875,
+                    0
+                  ]
+                },
+                {
+                  "time": 2,
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "name": "eyes",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": null
+                },
+                {
+                  "time": 1.2,
+                  "name": "eyes_closed"
+                },
+                {
+                  "time": 1.32,
+                  "name": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "mouth",
+          "timelines": [
+            {
+              "name": "attachment",
+              "keys": [
+                {
+                  "time": 0,
+                  "name": "mouth_smile"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "constraints": {
+        "ik": [],
+        "transform": [],
+        "path": [],
+        "physics": [],
+        "slider": []
+      },
+      "attachments": [],
+      "drawOrder": [],
+      "events": []
+    }
+  ],
+  "editorOrder": {
+    "skins": [
+      {
+        "name": "default",
+        "slots": [
+          "arm_l_fore",
+          "arm_l_hand",
+          "arm_l_upper",
+          "arm_r_fore",
+          "arm_r_hand",
+          "arm_r_upper",
+          "eyes",
+          "head",
+          "mouth",
+          "pants",
+          "torso"
+        ]
+      }
+    ],
+    "animations": [
+      "idle",
+      "idle__closed",
+      "idle__round",
+      "idle__small",
+      "idle__smile",
+      "idle__wide",
+      "talk",
+      "talk__closed",
+      "talk__round",
+      "talk__small",
+      "talk__smile",
+      "talk__wide"
+    ]
+  },
+  "images": [
+    {
+      "region": "pants",
+      "page": "../images/pants.png",
+      "width": 590,
+      "height": 675,
+      "hasAlpha": true,
+      "isBase": false
+    },
+    {
+      "region": "torso",
+      "page": "../images/torso.png",
+      "width": 423,
+      "height": 492,
+      "hasAlpha": true,
+      "isBase": false
+    },
+    {
+      "region": "arm_l_upper",
+      "page": "../images/arm_l_upper.png",
+      "width": 220,
+      "height": 239,
+      "hasAlpha": true,
+      "isBase": false
+    },
+    {
+      "region": "arm_l_fore",
+      "page": "../images/arm_l_fore.png",
+      "width": 233,
+      "height": 223,
+      "hasAlpha": true,
+      "isBase": false
+    },
+    {
+      "region": "arm_l_hand",
+      "page": "../images/arm_l_hand.png",
+      "width": 179,
+      "height": 191,
+      "hasAlpha": true,
+      "isBase": false
+    },
+    {
+      "region": "arm_r_upper",
+      "page": "../images/arm_r_upper.png",
+      "width": 105,
+      "height": 160,
+      "hasAlpha": true,
+      "isBase": false
+    },
+    {
+      "region": "arm_r_fore",
+      "page": "../images/arm_r_fore.png",
+      "width": 248,
+      "height": 189,
+      "hasAlpha": true,
+      "isBase": false
+    },
+    {
+      "region": "arm_r_hand",
+      "page": "../images/arm_r_hand.png",
+      "width": 182,
+      "height": 173,
+      "hasAlpha": true,
+      "isBase": false
+    },
+    {
+      "region": "head",
+      "page": "../images/head.png",
+      "width": 491,
+      "height": 397,
+      "hasAlpha": true,
+      "isBase": false
+    },
+    {
+      "region": "eyes_closed",
+      "page": "../images/eyes_closed.png",
+      "width": 148,
+      "height": 107,
+      "hasAlpha": true,
+      "isBase": false
+    },
+    {
+      "region": "eyes_half",
+      "page": "../images/eyes_half.png",
+      "width": 140,
+      "height": 47,
+      "hasAlpha": true,
+      "isBase": false
+    },
+    {
+      "region": "mouth_open_small",
+      "page": "../images/mouth_open_small.png",
+      "width": 58,
+      "height": 26,
+      "hasAlpha": true,
+      "isBase": false
+    },
+    {
+      "region": "mouth_open_wide",
+      "page": "../images/mouth_open_wide.png",
+      "width": 58,
+      "height": 37,
+      "hasAlpha": true,
+      "isBase": false
+    },
+    {
+      "region": "mouth_round",
+      "page": "../images/mouth_round.png",
+      "width": 58,
+      "height": 33,
+      "hasAlpha": true,
+      "isBase": false
+    },
+    {
+      "region": "mouth_smile",
+      "page": "../images/mouth_smile.png",
+      "width": 58,
+      "height": 24,
+      "hasAlpha": true,
+      "isBase": false
+    }
+  ],
+  "pageGrids": [],
+  "droppedStates": [],
+  "absentParts": [],
+  "meshBones": [],
+  "meshes": [],
+  "physics": [],
+  "deformTransforms": [],
+  "trackDerivations": [],
+  "rig": {
+    "archetype": "rio-v2",
+    "axisBone": null,
+    "axisSubtree": [],
+    "detached": [],
+    "slotOrder": [
+      "pants",
+      "torso",
+      "arm_l_upper",
+      "arm_l_fore",
+      "arm_l_hand",
+      "arm_r_upper",
+      "arm_r_fore",
+      "arm_r_hand",
+      "head",
+      "eyes",
+      "mouth"
+    ],
+    "meshKinds": {},
+    "meshDeclaredBones": {},
+    "meshSoftBones": {},
+    "deformMayFold": [],
+    "consumerDrivenMix": [],
+    "idleDrivesMeshes": null,
+    "axes": [],
+    "basePlates": [],
+    "meshSlotBudget": null,
+    "meshTriangleBudget": null,
+    "contactDepth": null,
+    "capContainmentCeiling": null,
+    "massBone": null,
+    "inwardUnit": null
+  },
+  "pages": [
+    {
+      "name": "../images/pants.png",
+      "width": 590,
+      "height": 675,
+      "pma": false,
+      "scale": null,
+      "regions": [
+        {
+          "name": "pants",
+          "x": 0,
+          "y": 0,
+          "width": 590,
+          "height": 675,
+          "offsetX": 0,
+          "offsetY": 0,
+          "originalWidth": 590,
+          "originalHeight": 675,
+          "degrees": 0,
+          "index": 0
+        }
+      ]
+    },
+    {
+      "name": "../images/torso.png",
+      "width": 423,
+      "height": 492,
+      "pma": false,
+      "scale": null,
+      "regions": [
+        {
+          "name": "torso",
+          "x": 0,
+          "y": 0,
+          "width": 423,
+          "height": 492,
+          "offsetX": 0,
+          "offsetY": 0,
+          "originalWidth": 423,
+          "originalHeight": 492,
+          "degrees": 0,
+          "index": 0
+        }
+      ]
+    },
+    {
+      "name": "../images/arm_l_upper.png",
+      "width": 220,
+      "height": 239,
+      "pma": false,
+      "scale": null,
+      "regions": [
+        {
+          "name": "arm_l_upper",
+          "x": 0,
+          "y": 0,
+          "width": 220,
+          "height": 239,
+          "offsetX": 0,
+          "offsetY": 0,
+          "originalWidth": 220,
+          "originalHeight": 239,
+          "degrees": 0,
+          "index": 0
+        }
+      ]
+    },
+    {
+      "name": "../images/arm_l_fore.png",
+      "width": 233,
+      "height": 223,
+      "pma": false,
+      "scale": null,
+      "regions": [
+        {
+          "name": "arm_l_fore",
+          "x": 0,
+          "y": 0,
+          "width": 233,
+          "height": 223,
+          "offsetX": 0,
+          "offsetY": 0,
+          "originalWidth": 233,
+          "originalHeight": 223,
+          "degrees": 0,
+          "index": 0
+        }
+      ]
+    },
+    {
+      "name": "../images/arm_l_hand.png",
+      "width": 179,
+      "height": 191,
+      "pma": false,
+      "scale": null,
+      "regions": [
+        {
+          "name": "arm_l_hand",
+          "x": 0,
+          "y": 0,
+          "width": 179,
+          "height": 191,
+          "offsetX": 0,
+          "offsetY": 0,
+          "originalWidth": 179,
+          "originalHeight": 191,
+          "degrees": 0,
+          "index": 0
+        }
+      ]
+    },
+    {
+      "name": "../images/arm_r_upper.png",
+      "width": 105,
+      "height": 160,
+      "pma": false,
+      "scale": null,
+      "regions": [
+        {
+          "name": "arm_r_upper",
+          "x": 0,
+          "y": 0,
+          "width": 105,
+          "height": 160,
+          "offsetX": 0,
+          "offsetY": 0,
+          "originalWidth": 105,
+          "originalHeight": 160,
+          "degrees": 0,
+          "index": 0
+        }
+      ]
+    },
+    {
+      "name": "../images/arm_r_fore.png",
+      "width": 248,
+      "height": 189,
+      "pma": false,
+      "scale": null,
+      "regions": [
+        {
+          "name": "arm_r_fore",
+          "x": 0,
+          "y": 0,
+          "width": 248,
+          "height": 189,
+          "offsetX": 0,
+          "offsetY": 0,
+          "originalWidth": 248,
+          "originalHeight": 189,
+          "degrees": 0,
+          "index": 0
+        }
+      ]
+    },
+    {
+      "name": "../images/arm_r_hand.png",
+      "width": 182,
+      "height": 173,
+      "pma": false,
+      "scale": null,
+      "regions": [
+        {
+          "name": "arm_r_hand",
+          "x": 0,
+          "y": 0,
+          "width": 182,
+          "height": 173,
+          "offsetX": 0,
+          "offsetY": 0,
+          "originalWidth": 182,
+          "originalHeight": 173,
+          "degrees": 0,
+          "index": 0
+        }
+      ]
+    },
+    {
+      "name": "../images/head.png",
+      "width": 491,
+      "height": 397,
+      "pma": false,
+      "scale": null,
+      "regions": [
+        {
+          "name": "head",
+          "x": 0,
+          "y": 0,
+          "width": 491,
+          "height": 397,
+          "offsetX": 0,
+          "offsetY": 0,
+          "originalWidth": 491,
+          "originalHeight": 397,
+          "degrees": 0,
+          "index": 0
+        }
+      ]
+    },
+    {
+      "name": "../images/eyes_closed.png",
+      "width": 148,
+      "height": 107,
+      "pma": false,
+      "scale": null,
+      "regions": [
+        {
+          "name": "eyes_closed",
+          "x": 0,
+          "y": 0,
+          "width": 148,
+          "height": 107,
+          "offsetX": 0,
+          "offsetY": 0,
+          "originalWidth": 148,
+          "originalHeight": 107,
+          "degrees": 0,
+          "index": 0
+        }
+      ]
+    },
+    {
+      "name": "../images/eyes_half.png",
+      "width": 140,
+      "height": 47,
+      "pma": false,
+      "scale": null,
+      "regions": [
+        {
+          "name": "eyes_half",
+          "x": 0,
+          "y": 0,
+          "width": 140,
+          "height": 47,
+          "offsetX": 0,
+          "offsetY": 0,
+          "originalWidth": 140,
+          "originalHeight": 47,
+          "degrees": 0,
+          "index": 0
+        }
+      ]
+    },
+    {
+      "name": "../images/mouth_open_small.png",
+      "width": 58,
+      "height": 26,
+      "pma": false,
+      "scale": null,
+      "regions": [
+        {
+          "name": "mouth_open_small",
+          "x": 0,
+          "y": 0,
+          "width": 58,
+          "height": 26,
+          "offsetX": 0,
+          "offsetY": 0,
+          "originalWidth": 58,
+          "originalHeight": 26,
+          "degrees": 0,
+          "index": 0
+        }
+      ]
+    },
+    {
+      "name": "../images/mouth_open_wide.png",
+      "width": 58,
+      "height": 37,
+      "pma": false,
+      "scale": null,
+      "regions": [
+        {
+          "name": "mouth_open_wide",
+          "x": 0,
+          "y": 0,
+          "width": 58,
+          "height": 37,
+          "offsetX": 0,
+          "offsetY": 0,
+          "originalWidth": 58,
+          "originalHeight": 37,
+          "degrees": 0,
+          "index": 0
+        }
+      ]
+    },
+    {
+      "name": "../images/mouth_round.png",
+      "width": 58,
+      "height": 33,
+      "pma": false,
+      "scale": null,
+      "regions": [
+        {
+          "name": "mouth_round",
+          "x": 0,
+          "y": 0,
+          "width": 58,
+          "height": 33,
+          "offsetX": 0,
+          "offsetY": 0,
+          "originalWidth": 58,
+          "originalHeight": 33,
+          "degrees": 0,
+          "index": 0
+        }
+      ]
+    },
+    {
+      "name": "../images/mouth_smile.png",
+      "width": 58,
+      "height": 24,
+      "pma": false,
+      "scale": null,
+      "regions": [
+        {
+          "name": "mouth_smile",
+          "x": 0,
+          "y": 0,
+          "width": 58,
+          "height": 24,
+          "offsetX": 0,
+          "offsetY": 0,
+          "originalWidth": 58,
+          "originalHeight": 24,
+          "degrees": 0,
+          "index": 0
+        }
+      ]
+    }
+  ],
+  "spine": {
+    "sha256": "d191a46c1a36aed2a37ddab7f6a7179f47662b7b97072f4cd0696a48c75eab18"
+  }
+}

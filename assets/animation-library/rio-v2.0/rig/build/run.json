@@ -1,0 +1,36 @@
+{
+  "spec": "rigc-run/1",
+  "package": {
+    "name": "@rig-c/core",
+    "version": "3.13.0"
+  },
+  "command": "build",
+  "started_at": "2026-12-15T09:33:12.792Z",
+  "finished_at": "2026-12-15T09:33:12.985Z",
+  "inputs": [
+    {
+      "role": "rig",
+      "path": "../rio.rig.json",
+      "sha256": "f8389fc14c4425ed359653c7a7b805286ef41afdd01219e11ed632d5a85e26aa"
+    },
+    {
+      "role": "motion",
+      "path": "../rio.motion.json",
+      "sha256": "71583d268e413561fd026c1c53bffb00d160138e09da641ba80a07d645ac2f3a"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "skeleton.atlas",
+      "sha256": "b840acc7368d6225b2ca58541b856bd5e3603cc9f7a537590b0f4de1c3538bd2"
+    },
+    {
+      "path": "skeleton.json",
+      "sha256": "d191a46c1a36aed2a37ddab7f6a7179f47662b7b97072f4cd0696a48c75eab18"
+    },
+    {
+      "path": "skeleton.model.json",
+      "sha256": "8919ac00220ebc5a8d26e353679ed77e3f436de63edae98e3ce434149e69ec28"
+    }
+  ]
+}

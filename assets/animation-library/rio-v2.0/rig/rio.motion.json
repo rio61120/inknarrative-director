@@ -1,0 +1,1487 @@
+{
+ "spec": "rigc-motion/1",
+ "archetype": "rio-v2",
+ "cut": "rio-v2",
+ "easings": {
+  "smooth": [
+   0.25,
+   0,
+   0.75,
+   1
+  ]
+ },
+ "animations": {
+  "idle": {
+   "duration": 3,
+   "loop": true,
+   "tracks": [
+    {
+     "bone": "torso",
+     "property": "translate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0,
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        0,
+        4
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 3,
+       "v": [
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "bone": "torso",
+     "property": "rotate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        1
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 3,
+       "v": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "bone": "head",
+     "property": "rotate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 0.9,
+       "v": [
+        -1.2
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 2.1,
+       "v": [
+        1.2
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 3,
+       "v": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "slot": "eyes",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": null
+      },
+      {
+       "t": 1.9,
+       "v": "eyes_closed"
+      },
+      {
+       "t": 2.04,
+       "v": null
+      }
+     ]
+    }
+   ]
+  },
+  "talk": {
+   "duration": 2,
+   "loop": true,
+   "tracks": [
+    {
+     "bone": "torso",
+     "property": "translate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0,
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 0.5,
+       "v": [
+        0,
+        3
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1,
+       "v": [
+        0,
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        0,
+        3
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 2,
+       "v": [
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "bone": "head",
+     "property": "rotate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 0.4,
+       "v": [
+        -2
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1,
+       "v": [
+        1
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        -1.6
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 2,
+       "v": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "slot": "mouth",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": null
+      },
+      {
+       "t": 0.12,
+       "v": "mouth_open_small"
+      },
+      {
+       "t": 0.3,
+       "v": "mouth_open_wide"
+      },
+      {
+       "t": 0.5,
+       "v": "mouth_open_small"
+      },
+      {
+       "t": 0.7,
+       "v": "mouth_round"
+      },
+      {
+       "t": 0.9,
+       "v": "mouth_open_small"
+      },
+      {
+       "t": 1.1,
+       "v": "mouth_open_wide"
+      },
+      {
+       "t": 1.3,
+       "v": "mouth_open_small"
+      },
+      {
+       "t": 1.5,
+       "v": "mouth_smile"
+      },
+      {
+       "t": 1.8,
+       "v": null
+      }
+     ]
+    },
+    {
+     "slot": "eyes",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": null
+      },
+      {
+       "t": 1.2,
+       "v": "eyes_closed"
+      },
+      {
+       "t": 1.32,
+       "v": null
+      }
+     ]
+    }
+   ]
+  },
+  "idle__closed": {
+   "duration": 3,
+   "loop": true,
+   "tracks": [
+    {
+     "bone": "torso",
+     "property": "translate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0,
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        0,
+        4
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 3,
+       "v": [
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "bone": "torso",
+     "property": "rotate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        1
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 3,
+       "v": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "bone": "head",
+     "property": "rotate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 0.9,
+       "v": [
+        -1.2
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 2.1,
+       "v": [
+        1.2
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 3,
+       "v": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "slot": "eyes",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": null
+      },
+      {
+       "t": 1.9,
+       "v": "eyes_closed"
+      },
+      {
+       "t": 2.04,
+       "v": null
+      }
+     ]
+    },
+    {
+     "slot": "mouth",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": null
+      }
+     ]
+    }
+   ]
+  },
+  "idle__small": {
+   "duration": 3,
+   "loop": true,
+   "tracks": [
+    {
+     "bone": "torso",
+     "property": "translate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0,
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        0,
+        4
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 3,
+       "v": [
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "bone": "torso",
+     "property": "rotate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        1
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 3,
+       "v": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "bone": "head",
+     "property": "rotate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 0.9,
+       "v": [
+        -1.2
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 2.1,
+       "v": [
+        1.2
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 3,
+       "v": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "slot": "eyes",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": null
+      },
+      {
+       "t": 1.9,
+       "v": "eyes_closed"
+      },
+      {
+       "t": 2.04,
+       "v": null
+      }
+     ]
+    },
+    {
+     "slot": "mouth",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": "mouth_open_small"
+      }
+     ]
+    }
+   ]
+  },
+  "idle__wide": {
+   "duration": 3,
+   "loop": true,
+   "tracks": [
+    {
+     "bone": "torso",
+     "property": "translate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0,
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        0,
+        4
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 3,
+       "v": [
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "bone": "torso",
+     "property": "rotate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        1
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 3,
+       "v": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "bone": "head",
+     "property": "rotate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 0.9,
+       "v": [
+        -1.2
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 2.1,
+       "v": [
+        1.2
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 3,
+       "v": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "slot": "eyes",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": null
+      },
+      {
+       "t": 1.9,
+       "v": "eyes_closed"
+      },
+      {
+       "t": 2.04,
+       "v": null
+      }
+     ]
+    },
+    {
+     "slot": "mouth",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": "mouth_open_wide"
+      }
+     ]
+    }
+   ]
+  },
+  "idle__round": {
+   "duration": 3,
+   "loop": true,
+   "tracks": [
+    {
+     "bone": "torso",
+     "property": "translate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0,
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        0,
+        4
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 3,
+       "v": [
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "bone": "torso",
+     "property": "rotate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        1
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 3,
+       "v": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "bone": "head",
+     "property": "rotate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 0.9,
+       "v": [
+        -1.2
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 2.1,
+       "v": [
+        1.2
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 3,
+       "v": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "slot": "eyes",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": null
+      },
+      {
+       "t": 1.9,
+       "v": "eyes_closed"
+      },
+      {
+       "t": 2.04,
+       "v": null
+      }
+     ]
+    },
+    {
+     "slot": "mouth",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": "mouth_round"
+      }
+     ]
+    }
+   ]
+  },
+  "idle__smile": {
+   "duration": 3,
+   "loop": true,
+   "tracks": [
+    {
+     "bone": "torso",
+     "property": "translate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0,
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        0,
+        4
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 3,
+       "v": [
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "bone": "torso",
+     "property": "rotate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        1
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 3,
+       "v": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "bone": "head",
+     "property": "rotate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 0.9,
+       "v": [
+        -1.2
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 2.1,
+       "v": [
+        1.2
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 3,
+       "v": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "slot": "eyes",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": null
+      },
+      {
+       "t": 1.9,
+       "v": "eyes_closed"
+      },
+      {
+       "t": 2.04,
+       "v": null
+      }
+     ]
+    },
+    {
+     "slot": "mouth",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": "mouth_smile"
+      }
+     ]
+    }
+   ]
+  },
+  "talk__closed": {
+   "duration": 2,
+   "loop": true,
+   "tracks": [
+    {
+     "bone": "torso",
+     "property": "translate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0,
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 0.5,
+       "v": [
+        0,
+        3
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1,
+       "v": [
+        0,
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        0,
+        3
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 2,
+       "v": [
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "bone": "head",
+     "property": "rotate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 0.4,
+       "v": [
+        -2
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1,
+       "v": [
+        1
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        -1.6
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 2,
+       "v": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "slot": "eyes",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": null
+      },
+      {
+       "t": 1.2,
+       "v": "eyes_closed"
+      },
+      {
+       "t": 1.32,
+       "v": null
+      }
+     ]
+    },
+    {
+     "slot": "mouth",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": null
+      }
+     ]
+    }
+   ]
+  },
+  "talk__small": {
+   "duration": 2,
+   "loop": true,
+   "tracks": [
+    {
+     "bone": "torso",
+     "property": "translate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0,
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 0.5,
+       "v": [
+        0,
+        3
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1,
+       "v": [
+        0,
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        0,
+        3
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 2,
+       "v": [
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "bone": "head",
+     "property": "rotate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 0.4,
+       "v": [
+        -2
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1,
+       "v": [
+        1
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        -1.6
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 2,
+       "v": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "slot": "eyes",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": null
+      },
+      {
+       "t": 1.2,
+       "v": "eyes_closed"
+      },
+      {
+       "t": 1.32,
+       "v": null
+      }
+     ]
+    },
+    {
+     "slot": "mouth",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": "mouth_open_small"
+      }
+     ]
+    }
+   ]
+  },
+  "talk__wide": {
+   "duration": 2,
+   "loop": true,
+   "tracks": [
+    {
+     "bone": "torso",
+     "property": "translate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0,
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 0.5,
+       "v": [
+        0,
+        3
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1,
+       "v": [
+        0,
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        0,
+        3
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 2,
+       "v": [
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "bone": "head",
+     "property": "rotate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 0.4,
+       "v": [
+        -2
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1,
+       "v": [
+        1
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        -1.6
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 2,
+       "v": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "slot": "eyes",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": null
+      },
+      {
+       "t": 1.2,
+       "v": "eyes_closed"
+      },
+      {
+       "t": 1.32,
+       "v": null
+      }
+     ]
+    },
+    {
+     "slot": "mouth",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": "mouth_open_wide"
+      }
+     ]
+    }
+   ]
+  },
+  "talk__round": {
+   "duration": 2,
+   "loop": true,
+   "tracks": [
+    {
+     "bone": "torso",
+     "property": "translate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0,
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 0.5,
+       "v": [
+        0,
+        3
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1,
+       "v": [
+        0,
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        0,
+        3
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 2,
+       "v": [
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "bone": "head",
+     "property": "rotate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 0.4,
+       "v": [
+        -2
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1,
+       "v": [
+        1
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        -1.6
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 2,
+       "v": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "slot": "eyes",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": null
+      },
+      {
+       "t": 1.2,
+       "v": "eyes_closed"
+      },
+      {
+       "t": 1.32,
+       "v": null
+      }
+     ]
+    },
+    {
+     "slot": "mouth",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": "mouth_round"
+      }
+     ]
+    }
+   ]
+  },
+  "talk__smile": {
+   "duration": 2,
+   "loop": true,
+   "tracks": [
+    {
+     "bone": "torso",
+     "property": "translate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0,
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 0.5,
+       "v": [
+        0,
+        3
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1,
+       "v": [
+        0,
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        0,
+        3
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 2,
+       "v": [
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "bone": "head",
+     "property": "rotate",
+     "keys": [
+      {
+       "t": 0,
+       "v": [
+        0
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 0.4,
+       "v": [
+        -2
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1,
+       "v": [
+        1
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 1.5,
+       "v": [
+        -1.6
+       ],
+       "ease": "smooth"
+      },
+      {
+       "t": 2,
+       "v": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "slot": "eyes",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": null
+      },
+      {
+       "t": 1.2,
+       "v": "eyes_closed"
+      },
+      {
+       "t": 1.32,
+       "v": null
+      }
+     ]
+    },
+    {
+     "slot": "mouth",
+     "property": "attachment",
+     "keys": [
+      {
+       "t": 0,
+       "v": "mouth_smile"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
